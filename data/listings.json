@@ -65,7 +65,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=FZiOKz&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F79479596.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D79479596",
     "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-27",
+    "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
@@ -600,7 +600,7 @@
     "intitule": "Business Developer B2B  (H/F)",
     "ville": "75013 Paris 13e Arrondissement",
     "contrat": "apprentissage",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
     "duree_mois": 24,
     "teletravail": "",
     "url": "https://happycab.fr/entreprise/jirco/offre-emploi/business-developer-b2b?source=franceTravail",
@@ -698,8 +698,8 @@
     "date_publication": "2026-11-03",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-11-29T14:00:54Z",
+    "active": false
   },
   "lba:196adb1b6489": {
     "id": "lba:196adb1b6489",
@@ -1040,8 +1040,8 @@
     "date_publication": "2026-11-27",
     "date_debut": "2027-01-02",
     "first_seen": "2026-11-28T13:59:04Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:28344ee83cae": {
     "id": "lba:28344ee83cae",
@@ -2174,8 +2174,8 @@
     "date_publication": "2026-11-26",
     "date_debut": null,
     "first_seen": "2026-11-28T13:59:04Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:514cedf81471": {
     "id": "lba:514cedf81471",
@@ -2984,8 +2984,8 @@
     "date_publication": "2026-11-04",
     "date_debut": null,
     "first_seen": "2026-10-31T10:47:50Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-11-29T14:00:54Z",
+    "active": false
   },
   "lba:6e7b7f18725e": {
     "id": "lba:6e7b7f18725e",
@@ -3470,8 +3470,8 @@
     "date_publication": "2026-10-29",
     "date_debut": null,
     "first_seen": "2026-10-30T11:14:56Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-11-29T14:00:54Z",
+    "active": false
   },
   "lba:8396725010f8": {
     "id": "lba:8396725010f8",
@@ -3686,8 +3686,8 @@
     "date_publication": "2026-11-27",
     "date_debut": "2026-11-27",
     "first_seen": "2026-11-28T13:59:04Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:899080ee5fff": {
     "id": "lba:899080ee5fff",
@@ -3830,8 +3830,8 @@
     "date_publication": "2025-05-06",
     "date_debut": "1970-01-01",
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-11-29T14:00:54Z",
+    "active": false
   },
   "lba:8edfb08ff96c": {
     "id": "lba:8edfb08ff96c",
@@ -4205,7 +4205,7 @@
     "teletravail": "",
     "url": "https://www.meteojob.com/jobs/57218907?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
     "categorie": "Développement",
-    "date_publication": "2026-11-22",
+    "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-10-02T10:57:45Z",
     "closed_at": null,
@@ -4311,13 +4311,13 @@
     "niveau": "",
     "duree_mois": null,
     "teletravail": "",
-    "url": "https://www.directemploi.com/candidatOffre/52195015?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-15",
+    "url": "https://www.directemploi.com/candidatOffre/57203386?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-11-28",
     "date_debut": null,
     "first_seen": "2026-10-15T09:41:19Z",
-    "closed_at": "2026-10-29T02:41:04Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:a43fda334697": {
     "id": "lba:a43fda334697",
@@ -5031,9 +5031,9 @@
     "niveau": "Licence, BUT, Licence Pro (Bac+3)",
     "duree_mois": 24,
     "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=BTunDp&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84912582.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84912582",
+    "url": "https://r.holeest.com/redirect?jd_token=ISpWxu&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85958210.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85958210",
     "categorie": "Data & IA",
-    "date_publication": "2026-10-28",
+    "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
@@ -5092,6 +5092,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-13T12:55:51Z",
     "active": false
+  },
+  "lba:d13f14690596": {
+    "id": "lba:d13f14690596",
+    "source": "lba",
+    "entreprise": "CLUB MED",
+    "intitule": "Alternance - Coordinateur Support SIRH H/F",
+    "ville": "75001 Paris",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": null,
+    "teletravail": "hybride",
+    "url": "https://r.holeest.com/redirect?jd_token=J0Eqw7&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85974329.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85974329",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-11-28",
+    "date_debut": null,
+    "first_seen": "2026-11-29T14:00:54Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:d1521db739ce": {
     "id": "lba:d1521db739ce",
@@ -5558,8 +5576,8 @@
     "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-11-28T13:59:04Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:e266d6f4590f": {
     "id": "lba:e266d6f4590f",
@@ -6026,8 +6044,8 @@
     "date_publication": "2026-11-27",
     "date_debut": "2026-11-27",
     "first_seen": "2026-11-28T13:59:04Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:f0cf93542ef6": {
     "id": "lba:f0cf93542ef6",
