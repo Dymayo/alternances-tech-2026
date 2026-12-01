@@ -143,24 +143,6 @@
     "closed_at": null,
     "active": true
   },
-  "lba:058ec93b68f0": {
-    "id": "lba:058ec93b68f0",
-    "source": "lba",
-    "entreprise": "IMCD FRANCE",
-    "intitule": "📌 Apprenti en Informatique F/H",
-    "ville": "93200 Saint-Denis",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179425631W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-09-15",
-    "date_debut": null,
-    "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": "2026-10-17T09:06:19Z",
-    "active": false
-  },
   "lba:06236d6c1cba": {
     "id": "lba:06236d6c1cba",
     "source": "lba",
@@ -266,8 +248,8 @@
     "date_publication": "2026-11-23",
     "date_debut": "2026-11-09",
     "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-01T23:37:37Z",
+    "active": false
   },
   "lba:08683cae3efd": {
     "id": "lba:08683cae3efd",
@@ -590,8 +572,8 @@
     "date_publication": "2026-10-31",
     "date_debut": null,
     "first_seen": "2026-11-01T11:45:19Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-01T23:37:37Z",
+    "active": false
   },
   "lba:15998836f6b7": {
     "id": "lba:15998836f6b7",
@@ -1325,7 +1307,7 @@
     "teletravail": "hybride",
     "url": "https://r.holeest.com/redirect?jd_token=qrSFUt&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83892083.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D83892083",
     "categorie": "Data & IA",
-    "date_publication": "2026-10-29",
+    "date_publication": "2026-11-29",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
@@ -1472,8 +1454,8 @@
     "date_publication": "2026-11-06",
     "date_debut": null,
     "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-01T23:37:37Z",
+    "active": false
   },
   "lba:3965daa4d690": {
     "id": "lba:3965daa4d690",
@@ -1564,6 +1546,24 @@
     "first_seen": "2026-10-29T03:07:42Z",
     "closed_at": "2026-11-10T13:20:54Z",
     "active": false
+  },
+  "lba:3ad008a60725": {
+    "id": "lba:3ad008a60725",
+    "source": "lba",
+    "entreprise": "POISSON",
+    "intitule": "Assistant Informatique Support &amp; Systèmes H/F",
+    "ville": "Rue de Maison-rouge 77220 Gretz-Armainvilliers",
+    "contrat": "indifferent",
+    "niveau": "BTS, DEUST (Bac+2)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=Jpr0gG&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86008371.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86008371",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-11-30",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:3bae77d9a0fb": {
     "id": "lba:3bae77d9a0fb",
@@ -2138,8 +2138,8 @@
     "date_publication": "2026-11-26",
     "date_debut": null,
     "first_seen": "2026-11-28T13:59:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-01T23:37:37Z",
+    "active": false
   },
   "lba:514cedf81471": {
     "id": "lba:514cedf81471",
@@ -2156,8 +2156,8 @@
     "date_publication": "2026-11-10",
     "date_debut": null,
     "first_seen": "2026-11-04T12:51:34Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-01T23:37:37Z",
+    "active": false
   },
   "lba:51db3eafb8d3": {
     "id": "lba:51db3eafb8d3",
@@ -2482,6 +2482,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-08T11:47:56Z",
     "active": false
+  },
+  "lba:5ae9369f2a6f": {
+    "id": "lba:5ae9369f2a6f",
+    "source": "lba",
+    "entreprise": "SOLOCAL GROUP",
+    "intitule": "Alternance Data Analyst H/F",
+    "ville": "92310 Sèvres",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=JoNNB7&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86006276.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86006276",
+    "categorie": "Data & IA",
+    "date_publication": "2026-11-30",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:5b42d4741e0f": {
     "id": "lba:5b42d4741e0f",
@@ -2842,6 +2860,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-03T12:41:33Z",
     "active": false
+  },
+  "lba:688b9ffd7bd7": {
+    "id": "lba:688b9ffd7bd7",
+    "source": "lba",
+    "entreprise": "CARREFOUR HYPERMARCHES",
+    "intitule": "Data/Business Analyst Pricing (F/H) - en Alternance",
+    "ville": "91300 Massy",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": 0,
+    "teletravail": "",
+    "url": "https://www.aplitrak.com/?adid=U2FicmluYS5Mb3JlZG9uLjg2OTk5LjEzNjgwQGNhcnJlZm91ci5hcGxpdHJhay5jb20",
+    "categorie": "Data & IA",
+    "date_publication": "2026-11-30",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:69e1c747ec81": {
     "id": "lba:69e1c747ec81",
@@ -3383,6 +3419,24 @@
     "closed_at": "2026-10-31T10:47:50Z",
     "active": false
   },
+  "lba:8214f8819a9c": {
+    "id": "lba:8214f8819a9c",
+    "source": "lba",
+    "entreprise": "KERCIA SOLUTIONS",
+    "intitule": "Administrateur / Administratrice systèmes et réseaux",
+    "ville": "15 CHEMIN DE MALACHER 38240 MEYLAN",
+    "contrat": "apprentissage",
+    "niveau": "BTS, DEUST (Bac+2)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b0d722933f25cc5664ca5f7/administrateur-administratrice-systèmes-et-réseaux",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-11-30",
+    "date_debut": "2026-11-30",
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:82c20c0a107d": {
     "id": "lba:82c20c0a107d",
     "source": "lba",
@@ -3470,8 +3524,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": "2026-11-28T13:59:04Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:8543846e9640": {
     "id": "lba:8543846e9640",
@@ -3761,6 +3815,24 @@
     "closed_at": "2026-10-29T02:41:04Z",
     "active": false
   },
+  "lba:8d423c61c680": {
+    "id": "lba:8d423c61c680",
+    "source": "lba",
+    "entreprise": "REPRO-IT",
+    "intitule": "Alternance - Technicien de Maintenance Itinérant - Photocopieurs et Systèmes d'Impression H/F",
+    "ville": "59000 Lille",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=JpinxM&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86007518.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bproduction%26utm_content%3Dfluxbonnealternance%26utm_term%3D86007518",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-11-30",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:8e4d2a2f49f1": {
     "id": "lba:8e4d2a2f49f1",
     "source": "lba",
@@ -3868,6 +3940,24 @@
     "first_seen": "2026-11-19T14:13:02Z",
     "closed_at": null,
     "active": true
+  },
+  "lba:923121e2b86c": {
+    "id": "lba:923121e2b86c",
+    "source": "lba",
+    "entreprise": "HOLDING GALAXITY",
+    "intitule": "Administrateur Système et Réseau en Alternance H/F",
+    "ville": "73000 Chambéry",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=JpQqbc&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86009677.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86009677",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-11-30",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:92f1efc2f2a0": {
     "id": "lba:92f1efc2f2a0",
@@ -4496,8 +4586,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-01T23:37:37Z",
+    "active": false
   },
   "lba:ae3486c3f3ee": {
     "id": "lba:ae3486c3f3ee",
@@ -4823,6 +4913,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:c2a1381f8dda": {
+    "id": "lba:c2a1381f8dda",
+    "source": "lba",
+    "entreprise": "Egis Group",
+    "intitule": "CDD - Consultant Conseil Digital &amp; Développement d’Activité F/H",
+    "ville": "93100 Montreuil",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "hybride",
+    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179858503W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
+    "categorie": "Développement",
+    "date_publication": "2026-11-27",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:c2e8fec13dce": {
     "id": "lba:c2e8fec13dce",
     "source": "lba",
@@ -5020,6 +5128,24 @@
     "first_seen": "2026-10-10T11:02:02Z",
     "closed_at": "2026-11-24T15:38:30Z",
     "active": false
+  },
+  "lba:cd0bda6b4b0e": {
+    "id": "lba:cd0bda6b4b0e",
+    "source": "lba",
+    "entreprise": "CYBRIONYX",
+    "intitule": "Business Developer B2B - IA et cybersécurité (H/F)",
+    "ville": "83000 Toulon",
+    "contrat": "apprentissage",
+    "niveau": "Bac, Bac Pro, BP (Bac)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YWRV",
+    "categorie": "Cybersécurité",
+    "date_publication": "2026-11-27",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:ce5b74530249": {
     "id": "lba:ce5b74530249",
@@ -5429,7 +5555,7 @@
     "teletravail": "hybride",
     "url": "https://r.holeest.com/redirect?jd_token=Hlo1rw&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80733348.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D80733348",
     "categorie": "Data & IA",
-    "date_publication": "2026-10-29",
+    "date_publication": "2026-11-29",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
@@ -5918,8 +6044,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": "2026-11-28T13:59:04Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:f0555c09295a": {
     "id": "lba:f0555c09295a",
@@ -6244,5 +6370,23 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-11T12:31:45Z",
     "active": false
+  },
+  "lba:ff590d81f425": {
+    "id": "lba:ff590d81f425",
+    "source": "lba",
+    "entreprise": "Opale Energies Engagées",
+    "intitule": "Alternance Ingénieur projets EnR et SIG - Appui au CDP (H/F)",
+    "ville": "84000 Avignon",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://jobs.makesense.org/fr/jobs/opale-energies-engagees-alternance-ingenieur-projets-enr-et-sig-appui-au-cdp-k7Qfmf9TDTIwcYQ3y96q?source=france_travail",
+    "categorie": "Développement",
+    "date_publication": "2026-11-24",
+    "date_debut": null,
+    "first_seen": "2026-12-01T23:37:37Z",
+    "active": true,
+    "closed_at": null
   }
 }
