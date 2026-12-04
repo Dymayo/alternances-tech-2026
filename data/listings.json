@@ -1,22 +1,4 @@
 {
-  "lba:00276234d5f2": {
-    "id": "lba:00276234d5f2",
-    "source": "lba",
-    "entreprise": "TECMA ARIES",
-    "intitule": "Apprenti Développeur IA H/F",
-    "ville": "10430 Rosières-près-Troyes",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=s9GmTo&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84024606.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84024606",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-02",
-    "date_debut": null,
-    "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": "2026-10-19T10:36:40Z",
-    "active": false
-  },
   "lba:0215d8004d52": {
     "id": "lba:0215d8004d52",
     "source": "lba",
@@ -428,8 +410,8 @@
     "date_publication": "2026-11-19",
     "date_debut": null,
     "first_seen": "2026-11-21T13:18:11Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-04T05:48:45Z",
+    "active": false
   },
   "lba:12298bf4536c": {
     "id": "lba:12298bf4536c",
@@ -662,8 +644,8 @@
     "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:18843f809a1b": {
     "id": "lba:18843f809a1b",
@@ -970,6 +952,24 @@
     "first_seen": "2026-11-10T13:20:54Z",
     "closed_at": "2026-11-21T13:18:11Z",
     "active": false
+  },
+  "lba:25263ae797f4": {
+    "id": "lba:25263ae797f4",
+    "source": "lba",
+    "entreprise": "IRIUM SOFTWARE",
+    "intitule": "Alternant conseiller support logiciel F/H",
+    "ville": "33000 Bordeaux",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179837756W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
+    "categorie": "Développement",
+    "date_publication": "2026-11-19",
+    "date_debut": null,
+    "first_seen": "2026-12-04T05:48:45Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:27a2f65bebb6": {
     "id": "lba:27a2f65bebb6",
@@ -1670,8 +1670,8 @@
     "date_publication": "2026-11-30",
     "date_debut": "2026-11-30",
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:3da9ff932cca": {
     "id": "lba:3da9ff932cca",
@@ -2174,8 +2174,8 @@
     "date_publication": "2026-12-01",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:514cedf81471": {
     "id": "lba:514cedf81471",
@@ -2264,8 +2264,8 @@
     "date_publication": "2026-11-02",
     "date_debut": null,
     "first_seen": "2026-11-04T12:51:34Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-04T05:48:45Z",
+    "active": false
   },
   "lba:54711d54afb6": {
     "id": "lba:54711d54afb6",
@@ -2300,8 +2300,8 @@
     "date_publication": "2026-12-01",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:55e191afad43": {
     "id": "lba:55e191afad43",
@@ -2426,8 +2426,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:582fbb00618a": {
     "id": "lba:582fbb00618a",
@@ -2477,7 +2477,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=JOnEZt&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F77463704.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D77463704",
     "categorie": "Embarqué & Électronique",
-    "date_publication": "2026-10-31",
+    "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-10-29T03:07:42Z",
     "closed_at": null,
@@ -3131,6 +3131,24 @@
     "active": false,
     "closed_at": "2026-11-12T13:37:11Z"
   },
+  "lba:70b832475bc5": {
+    "id": "lba:70b832475bc5",
+    "source": "lba",
+    "entreprise": "IXORA",
+    "intitule": "Alternance - Architecte Outils &amp; Automatisations H/F",
+    "ville": "78000 Versailles",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b11f53a4ff2f5008fffd8ce/alternance-architecte-outils-amp-automatisations-h-f",
+    "categorie": "Développement",
+    "date_publication": "2026-12-02",
+    "date_debut": null,
+    "first_seen": "2026-12-04T05:48:45Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:71fef30414ea": {
     "id": "lba:71fef30414ea",
     "source": "lba",
@@ -3275,6 +3293,24 @@
     "active": false,
     "closed_at": "2026-10-24T09:21:25Z"
   },
+  "lba:78aed4842096": {
+    "id": "lba:78aed4842096",
+    "source": "lba",
+    "entreprise": "CER FRANCE - AGC VENDEE",
+    "intitule": "Alternant Intelligence Artificielle (H/F)",
+    "ville": "85000 La Roche-sur-Yon",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 36,
+    "teletravail": "",
+    "url": "https://taleez.com/apply/alternant-intelligence-artificielle-h-f-la-roche-sur-yon-cerfrance-vendee/applying",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-03",
+    "date_debut": null,
+    "first_seen": "2026-12-04T05:48:45Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:78d348d8ba5b": {
     "id": "lba:78d348d8ba5b",
     "source": "lba",
@@ -3326,8 +3362,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:7cd28cd5a62a": {
     "id": "lba:7cd28cd5a62a",
@@ -3668,8 +3704,8 @@
     "date_publication": "2026-11-19",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:866361ce0bb6": {
     "id": "lba:866361ce0bb6",
@@ -3722,8 +3758,8 @@
     "date_publication": "2026-11-25",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-04T05:48:45Z"
   },
   "lba:86f6be61f091": {
     "id": "lba:86f6be61f091",
@@ -4172,8 +4208,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:955f4825408d": {
     "id": "lba:955f4825408d",
@@ -4244,8 +4280,8 @@
     "date_publication": "2026-11-18",
     "date_debut": "2027-08-30",
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:96cdacfd3b17": {
     "id": "lba:96cdacfd3b17",
@@ -4514,8 +4550,8 @@
     "date_publication": "2026-12-02",
     "date_debut": "2027-01-01",
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:a22b89a3683f": {
     "id": "lba:a22b89a3683f",
@@ -4606,6 +4642,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-03T12:41:33Z",
     "active": false
+  },
+  "lba:a60993020e58": {
+    "id": "lba:a60993020e58",
+    "source": "lba",
+    "entreprise": "ASFARFALHI VOYAGES ET TOURISME",
+    "intitule": "Développeur / Développeuse full-stack",
+    "ville": "2 BOULEVARD DES DAMES 13002 MARSEILLE",
+    "contrat": "apprentissage",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b1129f239429de24bef9b04/développeur-développeuse-full-stack",
+    "categorie": "Développement",
+    "date_publication": "2026-12-03",
+    "date_debut": "2026-12-03",
+    "first_seen": "2026-12-04T05:48:45Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:a60a1236c9d6": {
     "id": "lba:a60a1236c9d6",
@@ -4748,8 +4802,8 @@
     "date_publication": "2026-10-29",
     "date_debut": null,
     "first_seen": "2026-10-30T11:14:56Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-04T05:48:45Z",
+    "active": false
   },
   "lba:ae1bf7f6281d": {
     "id": "lba:ae1bf7f6281d",
@@ -5036,8 +5090,8 @@
     "date_publication": "2026-12-02",
     "date_debut": "2026-12-02",
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:bee349f25dd6": {
     "id": "lba:bee349f25dd6",
@@ -5234,8 +5288,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:c9270cab323e": {
     "id": "lba:c9270cab323e",
@@ -5252,8 +5306,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:c93b70956b53": {
     "id": "lba:c93b70956b53",
@@ -5270,8 +5324,8 @@
     "date_publication": "2026-11-19",
     "date_debut": "2026-11-29",
     "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-04T05:48:45Z",
+    "active": false
   },
   "lba:c9919e9b353b": {
     "id": "lba:c9919e9b353b",
@@ -5324,8 +5378,8 @@
     "date_publication": "2026-11-21",
     "date_debut": "2027-01-04",
     "first_seen": "2026-11-22T13:09:47Z",
-    "closed_at": "2026-11-25T15:23:03Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:cad8fd8da436": {
     "id": "lba:cad8fd8da436",
@@ -5702,8 +5756,8 @@
     "date_publication": "2026-12-02",
     "date_debut": "2026-12-02",
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:dc5af0dc4c45": {
     "id": "lba:dc5af0dc4c45",
@@ -5828,8 +5882,8 @@
     "date_publication": "2026-11-03",
     "date_debut": null,
     "first_seen": "2026-11-04T12:51:34Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-04T05:48:45Z",
+    "active": false
   },
   "lba:df4b31eecbbc": {
     "id": "lba:df4b31eecbbc",
@@ -6188,8 +6242,8 @@
     "date_publication": "2026-11-30",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:eb2b612e0b00": {
     "id": "lba:eb2b612e0b00",
@@ -6332,8 +6386,8 @@
     "date_publication": "2026-12-01",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-04T05:48:45Z"
   },
   "lba:f0555c09295a": {
     "id": "lba:f0555c09295a",
@@ -6424,6 +6478,24 @@
     "first_seen": "2026-11-12T13:37:11Z",
     "closed_at": "2026-11-15T12:34:53Z",
     "active": false
+  },
+  "lba:f33d03aaf244": {
+    "id": "lba:f33d03aaf244",
+    "source": "lba",
+    "entreprise": "SOPRA STERIA GROUP",
+    "intitule": "Alternance - Pmo - Assistant Chef de Projet - Spatial - Toulouse H/F",
+    "ville": "31000 Toulouse",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=KdPRBs&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86143273.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D86143273",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-12-03",
+    "date_debut": null,
+    "first_seen": "2026-12-04T05:48:45Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:f4754dcd7485": {
     "id": "lba:f4754dcd7485",
