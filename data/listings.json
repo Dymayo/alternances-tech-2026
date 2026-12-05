@@ -71,6 +71,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:03ef8bbde052": {
+    "id": "lba:03ef8bbde052",
+    "source": "lba",
+    "entreprise": "ATOS FRANCE",
+    "intitule": "Administrateur·rice Systèmes H/F",
+    "ville": "69001 Lyon",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=KJwsjS&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86206631.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86206631",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-04",
+    "date_debut": null,
+    "first_seen": "2026-12-05T14:06:25Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:04f64084b7ac": {
     "id": "lba:04f64084b7ac",
     "source": "lba",
@@ -124,6 +142,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
     "active": true
+  },
+  "lba:05cb80480ce1": {
+    "id": "lba:05cb80480ce1",
+    "source": "lba",
+    "entreprise": "CARREFOUR HYPERMARCHES",
+    "intitule": "Data - Bi &amp; Innovation - Alternant H/F",
+    "ville": "91300 Massy",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=K2N4K4&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85237096.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85237096",
+    "categorie": "Data & IA",
+    "date_publication": "2026-11-06",
+    "date_debut": null,
+    "first_seen": "2026-12-05T14:06:25Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:06236d6c1cba": {
     "id": "lba:06236d6c1cba",
@@ -428,8 +464,8 @@
     "date_publication": "2026-11-17",
     "date_debut": "2027-02-14",
     "first_seen": "2026-11-18T13:44:10Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:12963cbe5bc7": {
     "id": "lba:12963cbe5bc7",
@@ -569,7 +605,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=HbW8Cq&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85111213.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D85111213",
     "categorie": "Data & IA",
-    "date_publication": "2026-11-03",
+    "date_publication": "2026-12-03",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
@@ -700,24 +736,6 @@
     "first_seen": "2026-11-27T14:50:10Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:1ac1738f7cc3": {
-    "id": "lba:1ac1738f7cc3",
-    "source": "lba",
-    "entreprise": "ERYON",
-    "intitule": "Développeur·se Backend PHP / Symfony &amp; IA F/H",
-    "ville": "59000 Lille",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "hybride",
-    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179470692W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-09-23",
-    "date_debut": null,
-    "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": "2026-10-21T09:54:41Z",
-    "active": false
   },
   "lba:1b957975f141": {
     "id": "lba:1b957975f141",
@@ -968,8 +986,8 @@
     "date_publication": "2026-11-19",
     "date_debut": null,
     "first_seen": "2026-12-04T05:48:45Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:27a2f65bebb6": {
     "id": "lba:27a2f65bebb6",
@@ -1043,6 +1061,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:294eb556a1a5": {
+    "id": "lba:294eb556a1a5",
+    "source": "lba",
+    "entreprise": "FIDUCIAL",
+    "intitule": "Technicien Front Office H/F",
+    "ville": "33110 Le Bouscat",
+    "contrat": "indifferent",
+    "niveau": "BTS, DEUST (Bac+2)",
+    "duree_mois": 24,
+    "teletravail": "hybride",
+    "url": "https://r.holeest.com/redirect?jd_token=KG2SDw&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85425887.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85425887",
+    "categorie": "Développement",
+    "date_publication": "2026-11-12",
+    "date_debut": null,
+    "first_seen": "2026-12-05T14:06:25Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:2a9bd9f5bf12": {
     "id": "lba:2a9bd9f5bf12",
     "source": "lba",
@@ -1076,8 +1112,8 @@
     "date_publication": "2026-11-25",
     "date_debut": null,
     "first_seen": "2026-11-26T14:51:44Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:2b64dc1b4582": {
     "id": "lba:2b64dc1b4582",
@@ -1670,8 +1706,8 @@
     "date_publication": "2026-11-30",
     "date_debut": "2026-11-30",
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:3da9ff932cca": {
     "id": "lba:3da9ff932cca",
@@ -2282,8 +2318,8 @@
     "date_publication": "2026-11-04",
     "date_debut": null,
     "first_seen": "2026-11-05T12:59:40Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:54d1c3dcbc59": {
     "id": "lba:54d1c3dcbc59",
@@ -2879,24 +2915,6 @@
     "closed_at": null,
     "active": true
   },
-  "lba:65b638ad106c": {
-    "id": "lba:65b638ad106c",
-    "source": "lba",
-    "entreprise": "ORGANISATION ET DEVELOPPEMENT",
-    "intitule": "Technicien / Technicienne informatique",
-    "ville": "90 ESPLANADE DU GENERAL DE GAULLE 92400 COURBEVOIE",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ad52ca45334fda8505e5ac2/technicien-technicienne-informatique",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-18",
-    "date_debut": "2026-10-18",
-    "first_seen": "2026-10-19T10:36:40Z",
-    "active": false,
-    "closed_at": "2026-10-20T09:53:55Z"
-  },
   "lba:6760d31f86f4": {
     "id": "lba:6760d31f86f4",
     "source": "lba",
@@ -3074,8 +3092,8 @@
     "date_publication": "2026-11-05",
     "date_debut": null,
     "first_seen": "2026-11-06T12:47:28Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:6eb9d415ae45": {
     "id": "lba:6eb9d415ae45",
@@ -3146,8 +3164,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-04T05:48:45Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:71fef30414ea": {
     "id": "lba:71fef30414ea",
@@ -3308,8 +3326,8 @@
     "date_publication": "2026-12-03",
     "date_debut": null,
     "first_seen": "2026-12-04T05:48:45Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:78d348d8ba5b": {
     "id": "lba:78d348d8ba5b",
@@ -3362,8 +3380,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:7cd28cd5a62a": {
     "id": "lba:7cd28cd5a62a",
@@ -3650,8 +3668,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:8543846e9640": {
     "id": "lba:8543846e9640",
@@ -3828,7 +3846,7 @@
     "url": "https://r.holeest.com/redirect?jd_token=GiTuai&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84527125.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84527125",
     "categorie": "Développement",
     "date_publication": "2026-11-18",
-    "date_debut": "2026-11-18",
+    "date_debut": "2026-12-03",
     "first_seen": "2026-10-17T09:06:19Z",
     "closed_at": null,
     "active": true
@@ -4139,6 +4157,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:935618798485": {
+    "id": "lba:935618798485",
+    "source": "lba",
+    "entreprise": "CDC Habitat",
+    "intitule": "Alternant Chargé de projets Intelligence Artificielle (37) H/F",
+    "ville": "37000 Tours",
+    "contrat": "apprentissage",
+    "niveau": "Bac, Bac Pro, BP (Bac)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://www.aplitrak.com/?adid=ZGlyZ28uMTAwNTcuNjcwNkBjZGNoYWJpdGF0LmFwbGl0cmFrLmNvbQ",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-04",
+    "date_debut": null,
+    "first_seen": "2026-12-05T14:06:25Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:938894349671": {
     "id": "lba:938894349671",
     "source": "lba",
@@ -4208,8 +4244,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:955f4825408d": {
     "id": "lba:955f4825408d",
@@ -4658,8 +4694,8 @@
     "date_publication": "2026-12-03",
     "date_debut": "2026-12-03",
     "first_seen": "2026-12-04T05:48:45Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:a60a1236c9d6": {
     "id": "lba:a60a1236c9d6",
@@ -4877,6 +4913,24 @@
     "closed_at": "2026-11-23T15:46:49Z",
     "active": false
   },
+  "lba:b0aa914e2861": {
+    "id": "lba:b0aa914e2861",
+    "source": "lba",
+    "entreprise": "COMPAGNIE DES ALPES",
+    "intitule": "ALTERNANT(E) GOUVERNANCE, RISQUES ET CONFORMITÉ / CONTRÔLE SSI - H/F",
+    "ville": "75009 Paris 9e Arrondissement",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://compagniedesalpes.softy.pro/offre/230574?idt=5&h=2305740",
+    "categorie": "Cybersécurité",
+    "date_publication": "2026-12-04",
+    "date_debut": null,
+    "first_seen": "2026-12-05T14:06:25Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:b0b54705362d": {
     "id": "lba:b0b54705362d",
     "source": "lba",
@@ -5039,42 +5093,6 @@
     "closed_at": null,
     "active": true
   },
-  "lba:bc8436dfed7d": {
-    "id": "lba:bc8436dfed7d",
-    "source": "lba",
-    "entreprise": "IFCV APPRENTISSAGE",
-    "intitule": "Alternance - Chargé(e) de Missions Opérationnel & Relations Client",
-    "ville": "70 RUE ANATOLE FRANCE",
-    "contrat": "apprentissage",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6a87033bdc67ee321f638d58/chargé-e-de-missions-opérationnel-relations-client",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-08-20",
-    "date_debut": "2026-08-20",
-    "first_seen": "2026-08-21T05:36:18Z",
-    "closed_at": "2026-10-20T09:53:55Z",
-    "active": false
-  },
-  "lba:bd70051f45b0": {
-    "id": "lba:bd70051f45b0",
-    "source": "lba",
-    "entreprise": "Baudelet Holding",
-    "intitule": "Alternant Bac + 4 - Bac + 5 Développeur IA H/F",
-    "ville": "59173 Blaringhem",
-    "contrat": "indifferent",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 24,
-    "teletravail": "hybride",
-    "url": "https://r.holeest.com/redirect?jd_token=pKTDSm&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82701501.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D82701501",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-09-25",
-    "date_debut": null,
-    "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": "2026-10-20T09:53:55Z",
-    "active": false
-  },
   "lba:becf5e587661": {
     "id": "lba:becf5e587661",
     "source": "lba",
@@ -5219,6 +5237,24 @@
     "closed_at": "2026-10-29T02:41:04Z",
     "active": false
   },
+  "lba:c5879ecceadb": {
+    "id": "lba:c5879ecceadb",
+    "source": "lba",
+    "entreprise": "KPMG",
+    "intitule": "Alternance - Audit des Systèmes d'Information H/F",
+    "ville": "92400 Courbevoie",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=KCPXNu&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86182675.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86182675",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-04",
+    "date_debut": null,
+    "first_seen": "2026-12-05T14:06:25Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:c64de63b13f3": {
     "id": "lba:c64de63b13f3",
     "source": "lba",
@@ -5306,8 +5342,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:c93b70956b53": {
     "id": "lba:c93b70956b53",
@@ -5756,8 +5792,8 @@
     "date_publication": "2026-12-02",
     "date_debut": "2026-12-02",
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:dc5af0dc4c45": {
     "id": "lba:dc5af0dc4c45",
@@ -5830,24 +5866,6 @@
     "first_seen": "2026-10-31T10:47:50Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:dd9ffcabdb34": {
-    "id": "lba:dd9ffcabdb34",
-    "source": "lba",
-    "entreprise": "PROXISERVE",
-    "intitule": "Alternant Exploitation H/F",
-    "ville": "68190 Ensisheim",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=wkGkb3&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F81301139.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D81301139",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-15",
-    "date_debut": null,
-    "first_seen": "2026-10-14T09:59:23Z",
-    "closed_at": "2026-10-20T09:53:55Z",
-    "active": false
   },
   "lba:ddff7972417f": {
     "id": "lba:ddff7972417f",
@@ -6299,6 +6317,24 @@
     "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
+  "lba:ebd45dd5b5b7": {
+    "id": "lba:ebd45dd5b5b7",
+    "source": "lba",
+    "entreprise": "DATA GEST",
+    "intitule": "Assistant(e) Chef de Projet Marketing Opérationnel",
+    "ville": "8 RUE ANTOINE BOURDELLE 75015 PARIS",
+    "contrat": "apprentissage",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b129d9ff06e1d7814c39802/assistant-e-chef-de-projet-marketing-opérationnel",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-12-04",
+    "date_debut": "2027-01-04",
+    "first_seen": "2026-12-05T14:06:25Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:ebf4cb48c944": {
     "id": "lba:ebf4cb48c944",
     "source": "lba",
@@ -6368,8 +6404,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-05T14:06:25Z",
+    "active": false
   },
   "lba:eed683e3ed20": {
     "id": "lba:eed683e3ed20",
@@ -6494,8 +6530,8 @@
     "date_publication": "2026-12-03",
     "date_debut": null,
     "first_seen": "2026-12-04T05:48:45Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-05T14:06:25Z"
   },
   "lba:f4754dcd7485": {
     "id": "lba:f4754dcd7485",
