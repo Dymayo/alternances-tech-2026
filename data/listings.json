@@ -86,8 +86,8 @@
     "date_publication": "2026-12-04",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:04f64084b7ac": {
     "id": "lba:04f64084b7ac",
@@ -158,8 +158,8 @@
     "date_publication": "2026-11-06",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:06236d6c1cba": {
     "id": "lba:06236d6c1cba",
@@ -538,6 +538,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-01T11:45:19Z",
     "active": false
+  },
+  "lba:149d4bebd27f": {
+    "id": "lba:149d4bebd27f",
+    "source": "lba",
+    "entreprise": "COMMUNE DE FOUGERES",
+    "intitule": "Administrateur systèmes et réseaux / Développeur Web (H/F) en apprentissage",
+    "ville": "35300 Fougères",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/0kcxmz7cik8/administrateur-systemes-et-reseaux-developpeur-web-h-f-en-apprentissage",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-05",
+    "date_debut": null,
+    "first_seen": "2026-12-06T14:16:17Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:14c10b17bb12": {
     "id": "lba:14c10b17bb12",
@@ -1058,8 +1076,8 @@
     "date_publication": "2026-11-05",
     "date_debut": null,
     "first_seen": "2026-11-06T12:47:28Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-06T14:16:17Z",
+    "active": false
   },
   "lba:294eb556a1a5": {
     "id": "lba:294eb556a1a5",
@@ -1076,8 +1094,8 @@
     "date_publication": "2026-11-12",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:2a9bd9f5bf12": {
     "id": "lba:2a9bd9f5bf12",
@@ -4172,8 +4190,8 @@
     "date_publication": "2026-12-04",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:938894349671": {
     "id": "lba:938894349671",
@@ -4586,8 +4604,8 @@
     "date_publication": "2026-12-02",
     "date_debut": "2027-01-01",
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-06T14:16:17Z",
+    "active": false
   },
   "lba:a22b89a3683f": {
     "id": "lba:a22b89a3683f",
@@ -4928,8 +4946,8 @@
     "date_publication": "2026-12-04",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:b0b54705362d": {
     "id": "lba:b0b54705362d",
@@ -5252,8 +5270,8 @@
     "date_publication": "2026-12-04",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:c64de63b13f3": {
     "id": "lba:c64de63b13f3",
@@ -6260,8 +6278,8 @@
     "date_publication": "2026-11-30",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-06T14:16:17Z",
+    "active": false
   },
   "lba:eb2b612e0b00": {
     "id": "lba:eb2b612e0b00",
@@ -6332,8 +6350,8 @@
     "date_publication": "2026-12-04",
     "date_debut": "2027-01-04",
     "first_seen": "2026-12-05T14:06:25Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:ebf4cb48c944": {
     "id": "lba:ebf4cb48c944",
@@ -6638,8 +6656,8 @@
     "date_publication": "2026-11-05",
     "date_debut": null,
     "first_seen": "2026-11-10T13:20:54Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-06T14:16:17Z",
+    "active": false
   },
   "lba:f97b049330ba": {
     "id": "lba:f97b049330ba",
