@@ -374,8 +374,8 @@
     "date_publication": null,
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-07T16:45:57Z",
+    "active": false
   },
   "lba:10231c055eab": {
     "id": "lba:10231c055eab",
@@ -394,24 +394,6 @@
     "first_seen": "2026-10-08T11:52:00Z",
     "closed_at": "2026-10-30T11:14:56Z",
     "active": false
-  },
-  "lba:102ef72e2276": {
-    "id": "lba:102ef72e2276",
-    "source": "lba",
-    "entreprise": "LELITES PARTICIPATIONS",
-    "intitule": "Technicien / Technicienne informatique",
-    "ville": "45 ROUTE NATIONALE 10 78310 COIGNIERES",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ad8d77a89b32213e2c3a0d3/technicien-technicienne-informatique",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-21",
-    "date_debut": "2026-10-21",
-    "first_seen": "2026-10-22T09:55:01Z",
-    "active": false,
-    "closed_at": "2026-10-23T09:49:26Z"
   },
   "lba:104bfda0cad9": {
     "id": "lba:104bfda0cad9",
@@ -554,8 +536,8 @@
     "date_publication": "2026-12-05",
     "date_debut": null,
     "first_seen": "2026-12-06T14:16:17Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:14c10b17bb12": {
     "id": "lba:14c10b17bb12",
@@ -1007,6 +989,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:25ea11abe806": {
+    "id": "lba:25ea11abe806",
+    "source": "lba",
+    "entreprise": "LICORNE",
+    "intitule": "&amp; Automation Engineer - Alternance H/F",
+    "ville": "75001 Paris",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": 12,
+    "teletravail": "hybride",
+    "url": "https://r.holeest.com/redirect?jd_token=L3a2JY&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86229697.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86229697",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-06",
+    "date_debut": null,
+    "first_seen": "2026-12-07T16:45:57Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:27a2f65bebb6": {
     "id": "lba:27a2f65bebb6",
     "source": "lba",
@@ -1436,8 +1436,8 @@
     "date_publication": "2026-11-07",
     "date_debut": null,
     "first_seen": "2026-11-10T13:20:54Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-07T16:45:57Z",
+    "active": false
   },
   "lba:3643f7c5de85": {
     "id": "lba:3643f7c5de85",
@@ -1814,8 +1814,8 @@
     "date_publication": "2026-11-25",
     "date_debut": null,
     "first_seen": "2026-11-26T14:51:44Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-07T16:45:57Z",
+    "active": false
   },
   "lba:41f3aa43ec1b": {
     "id": "lba:41f3aa43ec1b",
@@ -2354,8 +2354,8 @@
     "date_publication": "2026-12-01",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-07T16:45:57Z",
+    "active": false
   },
   "lba:55e191afad43": {
     "id": "lba:55e191afad43",
@@ -2896,6 +2896,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-27T14:50:10Z",
     "active": false
+  },
+  "lba:644c604f236e": {
+    "id": "lba:644c604f236e",
+    "source": "lba",
+    "entreprise": "CONSTELLATION",
+    "intitule": "Alternant Administrateur Cloud et Sécurité F/H - Constellation",
+    "ville": "31000 Toulouse",
+    "contrat": "professionnalisation",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://recrutement.constellation.fr/fr/offres/alternant-administrateur-cloud-et-securite-8e4fff?utm_source=francetravail&utm_medium=job-board",
+    "categorie": "Cybersécurité",
+    "date_publication": "2026-11-25",
+    "date_debut": null,
+    "first_seen": "2026-12-07T16:45:57Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:6505426ce90d": {
     "id": "lba:6505426ce90d",
@@ -4835,7 +4853,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=HbmkKf&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85186653.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85186653",
     "categorie": "Développement",
-    "date_publication": "2026-11-05",
+    "date_publication": "2026-12-05",
     "date_debut": null,
     "first_seen": "2026-11-06T12:47:28Z",
     "closed_at": null,
@@ -5633,6 +5651,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:d4f7f494a9ef": {
+    "id": "lba:d4f7f494a9ef",
+    "source": "lba",
+    "entreprise": "CULTIVONS LE MIEUX MANGER",
+    "intitule": "Chargé d'animation alimentation durable en alternance (H/F)",
+    "ville": "72300 Sablé-sur-Sarthe",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://jobs.makesense.org/fr/jobs/cultivons-le-mieux-manger-chargee-danimation-alimentation-durable-en-alternance-Z4izi77UHLfgjuVENiOU?source=france_travail",
+    "categorie": "Autre",
+    "date_publication": "2026-11-13",
+    "date_debut": null,
+    "first_seen": "2026-12-07T16:45:57Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:d4fcacfb9324": {
     "id": "lba:d4fcacfb9324",
     "source": "lba",
@@ -6352,24 +6388,6 @@
     "first_seen": "2026-12-05T14:06:25Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:ebf4cb48c944": {
-    "id": "lba:ebf4cb48c944",
-    "source": "lba",
-    "entreprise": "GENERALI VIE",
-    "intitule": "Alt - Technicien Informatique H/F",
-    "ville": "93200 Saint-Denis",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 18,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=pGWF0M&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83255720.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83255720",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-10",
-    "date_debut": null,
-    "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": "2026-10-23T09:49:26Z",
-    "active": false
   },
   "lba:ec0220d8c82c": {
     "id": "lba:ec0220d8c82c",
