@@ -71,6 +71,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:02dd9a8f9fc2": {
+    "id": "lba:02dd9a8f9fc2",
+    "source": "lba",
+    "entreprise": "EXPERIS FRANCE",
+    "intitule": "Technicien d'exploitation IT (F/H)",
+    "ville": "Route de Saint Joseph 44300 Nantes",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": 0,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b16b227f06e1d7814c45a69/technicien-d-exploitation-it-f-h",
+    "categorie": "Autre",
+    "date_publication": "2026-12-07",
+    "date_debut": "2027-01-18",
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:03ef8bbde052": {
     "id": "lba:03ef8bbde052",
     "source": "lba",
@@ -155,7 +173,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=K2N4K4&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85237096.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85237096",
     "categorie": "Data & IA",
-    "date_publication": "2026-11-06",
+    "date_publication": "2026-12-06",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
     "closed_at": null,
@@ -701,6 +719,24 @@
     "closed_at": "2026-11-29T14:00:54Z",
     "active": false
   },
+  "lba:18bfd2b4c171": {
+    "id": "lba:18bfd2b4c171",
+    "source": "lba",
+    "entreprise": "DATAMINDS IO",
+    "intitule": "AI/ML Engineer (H/F)",
+    "ville": "59510 Hem",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HVCD",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-07",
+    "date_debut": null,
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:196adb1b6489": {
     "id": "lba:196adb1b6489",
     "source": "lba",
@@ -1004,8 +1040,8 @@
     "date_publication": "2026-12-06",
     "date_debut": null,
     "first_seen": "2026-12-07T16:45:57Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:27a2f65bebb6": {
     "id": "lba:27a2f65bebb6",
@@ -1024,6 +1060,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-10-31T10:47:50Z",
     "active": false
+  },
+  "lba:27c387cd1274": {
+    "id": "lba:27c387cd1274",
+    "source": "lba",
+    "entreprise": "SYSCO FRANCE SAS",
+    "intitule": "Chef de Projet Transformation - Alternance H/F",
+    "ville": "14 Rue Gerty Archimede 75012 Paris",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=LaWTP1&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86244121.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D86244121",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-12-07",
+    "date_debut": null,
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:27de1719f9f7": {
     "id": "lba:27de1719f9f7",
@@ -1349,6 +1403,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:319eaefcc68f": {
+    "id": "lba:319eaefcc68f",
+    "source": "lba",
+    "entreprise": "EXPERIS FRANCE",
+    "intitule": "Technicien de Supervision IT (F/H)",
+    "ville": "Route de Saint Joseph 44300 Nantes",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": 0,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b16b384f06e1d7814c45b3a/technicien-de-supervision-it-f-h",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-07",
+    "date_debut": "2027-01-18",
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:31bec661e245": {
     "id": "lba:31bec661e245",
     "source": "lba",
@@ -1547,24 +1619,6 @@
     "closed_at": null,
     "active": true
   },
-  "lba:3a6a26f02be5": {
-    "id": "lba:3a6a26f02be5",
-    "source": "lba",
-    "entreprise": "ELAP",
-    "intitule": "APPRENTI TECHNICIEN INFORMATIQUE SUPPORT SYSTEME RESEAUX (H/F)",
-    "ville": "83170 Brignoles",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6acc08c100af3511ff44b597/apprenti-technicien-informatique-support-systeme-reseaux-h-f",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-09",
-    "date_debut": null,
-    "first_seen": "2026-10-12T12:54:25Z",
-    "closed_at": "2026-10-24T09:21:25Z",
-    "active": false
-  },
   "lba:3ab8e1b99ce2": {
     "id": "lba:3ab8e1b99ce2",
     "source": "lba",
@@ -1744,6 +1798,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-11T12:31:45Z",
     "active": false
+  },
+  "lba:3fab36374822": {
+    "id": "lba:3fab36374822",
+    "source": "lba",
+    "entreprise": "SYSCO FRANCE",
+    "intitule": "Chef de projet transformation - Alternance H/F",
+    "ville": "94270 Le Kremlin-Bicêtre",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://www.meteojob.com/jobs/58534101?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-12-07",
+    "date_debut": null,
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:3fe9a4f17dce": {
     "id": "lba:3fe9a4f17dce",
@@ -2285,6 +2357,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:52b2cbd2acc1": {
+    "id": "lba:52b2cbd2acc1",
+    "source": "lba",
+    "entreprise": "T'HOMPOUSS CONSULTANTS",
+    "intitule": "Développeur ou développeuse IA en alternance F/H",
+    "ville": "69300 Caluire-et-Cuire",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "hybride",
+    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179790124W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
+    "categorie": "Data & IA",
+    "date_publication": "2026-11-13",
+    "date_debut": null,
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:53a76aa87547": {
     "id": "lba:53a76aa87547",
     "source": "lba",
@@ -2714,8 +2804,8 @@
     "date_publication": "2026-10-07",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
   },
   "lba:5e81c6ce4de9": {
     "id": "lba:5e81c6ce4de9",
@@ -2822,8 +2912,8 @@
     "date_publication": "2026-11-16",
     "date_debut": null,
     "first_seen": "2026-11-18T13:44:10Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
   },
   "lba:6310a0bd08d4": {
     "id": "lba:6310a0bd08d4",
@@ -2912,8 +3002,8 @@
     "date_publication": "2026-11-25",
     "date_debut": null,
     "first_seen": "2026-12-07T16:45:57Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:6505426ce90d": {
     "id": "lba:6505426ce90d",
@@ -3329,24 +3419,6 @@
     "active": false,
     "closed_at": "2026-11-08T11:47:56Z"
   },
-  "lba:7842d9aa500f": {
-    "id": "lba:7842d9aa500f",
-    "source": "lba",
-    "entreprise": "Établissement Public du Château",
-    "intitule": "Apprenti Service informatique (H/F)",
-    "ville": "78000 Versailles",
-    "contrat": "apprentissage",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprenti-service-informatique-hf-1",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-22",
-    "date_debut": "2026-11-14",
-    "first_seen": "2026-10-23T09:49:26Z",
-    "active": false,
-    "closed_at": "2026-10-24T09:21:25Z"
-  },
   "lba:78aed4842096": {
     "id": "lba:78aed4842096",
     "source": "lba",
@@ -3704,8 +3776,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": "2026-12-05T14:06:25Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:8543846e9640": {
     "id": "lba:8543846e9640",
@@ -3920,8 +3992,8 @@
     "date_publication": "2026-11-27",
     "date_debut": "2026-11-27",
     "first_seen": "2026-11-28T13:59:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
   },
   "lba:899080ee5fff": {
     "id": "lba:899080ee5fff",
@@ -4295,7 +4367,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=DKOExo&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85237872.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85237872",
     "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-11-06",
+    "date_publication": "2026-12-06",
     "date_debut": null,
     "first_seen": "2026-10-10T11:02:02Z",
     "closed_at": null,
@@ -4964,8 +5036,8 @@
     "date_publication": "2026-12-04",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
   },
   "lba:b0b54705362d": {
     "id": "lba:b0b54705362d",
@@ -5000,8 +5072,26 @@
     "date_publication": "2026-11-10",
     "date_debut": null,
     "first_seen": "2026-11-11T12:31:45Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
+  },
+  "lba:b209ee888d65": {
+    "id": "lba:b209ee888d65",
+    "source": "lba",
+    "entreprise": "HOMESERVE",
+    "intitule": "Développeur en Alternance H/F",
+    "ville": "69001 Lyon",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": null,
+    "teletravail": "hybride",
+    "url": "https://r.holeest.com/redirect?jd_token=LaTsCb&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86243908.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D86243908",
+    "categorie": "Développement",
+    "date_publication": "2026-12-07",
+    "date_debut": null,
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:b22b33f1ae87": {
     "id": "lba:b22b33f1ae87",
@@ -5216,8 +5306,8 @@
     "date_publication": "2026-10-19",
     "date_debut": "2026-10-19",
     "first_seen": "2026-10-19T10:36:40Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
   },
   "lba:c2a1381f8dda": {
     "id": "lba:c2a1381f8dda",
@@ -5363,6 +5453,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:c8c6ad72bbb0": {
+    "id": "lba:c8c6ad72bbb0",
+    "source": "lba",
+    "entreprise": "ELECTRICITE INDUSTRIELLE J. P. FAUCHE",
+    "intitule": "Data Engineer - Ingénieur Machine Learning H/F",
+    "ville": "82000 Montauban",
+    "contrat": "indifferent",
+    "niveau": "BTS, DEUST (Bac+2)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=L949OJ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86237362.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86237362",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-07",
+    "date_debut": null,
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:c9270cab323e": {
     "id": "lba:c9270cab323e",
     "source": "lba",
@@ -5432,8 +5540,8 @@
     "date_publication": "2026-11-07",
     "date_debut": null,
     "first_seen": "2026-11-14T11:59:19Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
   },
   "lba:cab586cc9680": {
     "id": "lba:cab586cc9680",
@@ -5666,8 +5774,8 @@
     "date_publication": "2026-11-13",
     "date_debut": null,
     "first_seen": "2026-12-07T16:45:57Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-08T16:25:58Z"
   },
   "lba:d4fcacfb9324": {
     "id": "lba:d4fcacfb9324",
@@ -5993,6 +6101,24 @@
     "active": false,
     "closed_at": "2026-11-20T13:54:34Z"
   },
+  "lba:dff610f143a6": {
+    "id": "lba:dff610f143a6",
+    "source": "lba",
+    "entreprise": "BUROTICA",
+    "intitule": "Technicien supports logiciels de gestion et GED – Niveau 1 (H/F)",
+    "ville": "39 RUE DU DOCTEUR ROUX 49300 CHOLET",
+    "contrat": "apprentissage",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b16726af06e1d7814c436f1/technicien-supports-logiciels-de-gestion-et-ged-niveau-1-h-f",
+    "categorie": "Développement",
+    "date_publication": "2026-12-07",
+    "date_debut": "2026-12-07",
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:e1d0e47baf13": {
     "id": "lba:e1d0e47baf13",
     "source": "lba",
@@ -6008,8 +6134,8 @@
     "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-11-28T13:59:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-08T16:25:58Z",
+    "active": false
   },
   "lba:e266d6f4590f": {
     "id": "lba:e266d6f4590f",
@@ -6082,6 +6208,24 @@
     "first_seen": "2026-11-17T14:12:49Z",
     "closed_at": "2026-11-19T14:13:02Z",
     "active": false
+  },
+  "lba:e497c2a1c1a8": {
+    "id": "lba:e497c2a1c1a8",
+    "source": "lba",
+    "entreprise": "CCV BEAUMANOIR",
+    "intitule": "Alternant Data Analyst - Scientist H/F",
+    "ville": "35400 Saint-Malo",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=LdXe7Y&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86258331.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86258331",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-07",
+    "date_debut": null,
+    "first_seen": "2026-12-08T16:25:58Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:e553af868b22": {
     "id": "lba:e553af868b22",
@@ -6389,24 +6533,6 @@
     "closed_at": null,
     "active": true
   },
-  "lba:ec0220d8c82c": {
-    "id": "lba:ec0220d8c82c",
-    "source": "lba",
-    "entreprise": "AUTOMOTIVE CELLS COMPANY SE",
-    "intitule": "(ALTERNANCE) Chargé Génie Electrique F/H (H/F)",
-    "ville": "62138 Billy-Berclau",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://taleez.com/apply/-alternance-charge-genie-electrique-f-h-billy-berclau-acc-automotive-cells-company/applying",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-09-25",
-    "date_debut": null,
-    "first_seen": "2026-09-26T09:45:34Z",
-    "closed_at": "2026-10-24T09:21:25Z",
-    "active": false
-  },
   "lba:ec5dfa34d541": {
     "id": "lba:ec5dfa34d541",
     "source": "lba",
@@ -6440,8 +6566,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": "2026-12-05T14:06:25Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:eed683e3ed20": {
     "id": "lba:eed683e3ed20",
@@ -6581,7 +6707,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=HecbLW&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82058452.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D82058452",
     "categorie": "Data & IA",
-    "date_publication": "2026-11-05",
+    "date_publication": "2026-12-06",
     "date_debut": null,
     "first_seen": "2026-11-23T15:46:49Z",
     "closed_at": null,
