@@ -626,8 +626,44 @@
     "date_publication": "2026-12-03",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
+  },
+  "lba:15d3cea17e97": {
+    "id": "lba:15d3cea17e97",
+    "source": "lba",
+    "entreprise": "WINK",
+    "intitule": "Growth Marketing - B2B SaaS (H/F)",
+    "ville": "75008 Paris 8e Arrondissement",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://career.wink-lab.com/apply/350583a6-41fc-4e11-8d14-1d80fda26363?utm_source=francetravailbasic",
+    "categorie": "Data & IA",
+    "date_publication": "2026-11-10",
+    "date_debut": null,
+    "first_seen": "2026-12-10T20:41:18Z",
+    "active": true,
+    "closed_at": null
+  },
+  "lba:1629de23c70d": {
+    "id": "lba:1629de23c70d",
+    "source": "lba",
+    "entreprise": "ASSISTANCE SERVICES",
+    "intitule": "Stage Cybersécurité - Gouvernance, Risques et Conformité F/H",
+    "ville": "13009 Marseille 9e Arrondissement",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": 6,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1929ba0e90dac97d6d0a94/stage-cybersécurité-gouvernance-risques-et-conformité-f-h",
+    "categorie": "Cybersécurité",
+    "date_publication": "2026-12-09",
+    "date_debut": "2027-01-04",
+    "first_seen": "2026-12-10T20:41:18Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:166786a716c5": {
     "id": "lba:166786a716c5",
@@ -1094,8 +1130,8 @@
     "date_publication": "2026-11-27",
     "date_debut": "2027-01-02",
     "first_seen": "2026-11-28T13:59:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:28344ee83cae": {
     "id": "lba:28344ee83cae",
@@ -1364,8 +1400,8 @@
     "date_publication": "2026-11-26",
     "date_debut": null,
     "first_seen": "2026-11-27T14:50:10Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:2f155f0288a0": {
     "id": "lba:2f155f0288a0",
@@ -2372,8 +2408,8 @@
     "date_publication": "2026-11-13",
     "date_debut": null,
     "first_seen": "2026-12-08T16:25:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:53a76aa87547": {
     "id": "lba:53a76aa87547",
@@ -2516,8 +2552,8 @@
     "date_publication": "2026-11-26",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:576570656417": {
     "id": "lba:576570656417",
@@ -2837,11 +2873,11 @@
     "teletravail": "",
     "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/yofarmh7kg8/alternance-technicien-informatique",
     "categorie": "Développement",
-    "date_publication": "2026-11-17",
+    "date_publication": "2026-12-09",
     "date_debut": null,
     "first_seen": "2026-11-18T13:44:10Z",
-    "closed_at": "2026-11-22T13:09:47Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:6244a4ed7094": {
     "id": "lba:6244a4ed7094",
@@ -3629,7 +3665,7 @@
     "teletravail": "",
     "url": "https://r.holeest.com/redirect?jd_token=pJ4gxe&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83091791.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83091791",
     "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-11-07",
+    "date_publication": "2026-12-08",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
@@ -3668,8 +3704,8 @@
     "date_publication": "2026-11-30",
     "date_debut": "2026-11-30",
     "first_seen": "2026-12-01T23:37:37Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:82c20c0a107d": {
     "id": "lba:82c20c0a107d",
@@ -4424,8 +4460,8 @@
     "date_publication": "2026-11-20",
     "date_debut": null,
     "first_seen": "2026-11-21T13:18:11Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:9780ea11ee4c": {
     "id": "lba:9780ea11ee4c",
@@ -4514,8 +4550,8 @@
     "date_publication": "2026-11-19",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:99bd475e70f5": {
     "id": "lba:99bd475e70f5",
@@ -4534,6 +4570,24 @@
     "first_seen": "2026-11-13T12:55:51Z",
     "closed_at": "2026-11-24T15:38:30Z",
     "active": false
+  },
+  "lba:9b146cf0baea": {
+    "id": "lba:9b146cf0baea",
+    "source": "lba",
+    "entreprise": "ASSISTANCE SERVICES",
+    "intitule": "Stage Transformation Numérique structuration des données H/F",
+    "ville": "13009 Marseille 9e Arrondissement",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": 6,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b192c547350239bcf44ab3f/stage-transformation-numérique-structuration-des-données-h-f",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-09",
+    "date_debut": "2027-01-04",
+    "first_seen": "2026-12-10T20:41:18Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:9b7410674f77": {
     "id": "lba:9b7410674f77",
@@ -4730,8 +4784,8 @@
     "date_publication": "2026-12-07",
     "date_debut": null,
     "first_seen": "2026-12-09T18:45:13Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:a43fda334697": {
     "id": "lba:a43fda334697",
@@ -4928,8 +4982,8 @@
     "date_publication": "2026-12-08",
     "date_debut": null,
     "first_seen": "2026-12-09T18:45:13Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-10T20:41:18Z"
   },
   "lba:ace71bf1a41b": {
     "id": "lba:ace71bf1a41b",
@@ -4946,8 +5000,8 @@
     "date_publication": "2026-12-05",
     "date_debut": null,
     "first_seen": "2026-11-06T12:47:28Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:adb8ffd6b574": {
     "id": "lba:adb8ffd6b574",
@@ -5219,6 +5273,24 @@
     "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
+  "lba:b725117dc252": {
+    "id": "lba:b725117dc252",
+    "source": "lba",
+    "entreprise": "SANEF",
+    "intitule": "Stage - Analyste Performance et Opérations H/F",
+    "ville": "Allée des Moulineaux 92130 Issy-les-Moulineaux",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 6,
+    "teletravail": "hybride",
+    "url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=268d13f4-40c8-480e-9e05-da05f4f3c793",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-09",
+    "date_debut": "2026-12-09",
+    "first_seen": "2026-12-10T20:41:18Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:b7d6dd1ffbb9": {
     "id": "lba:b7d6dd1ffbb9",
     "source": "lba",
@@ -5326,6 +5398,24 @@
     "first_seen": "2026-10-19T10:36:40Z",
     "closed_at": "2026-12-08T16:25:58Z",
     "active": false
+  },
+  "lba:c2635c783062": {
+    "id": "lba:c2635c783062",
+    "source": "lba",
+    "entreprise": "BUROTICA",
+    "intitule": "Technicien / Technicienne support logiciel",
+    "ville": "49300 Cholet",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JTJR",
+    "categorie": "Développement",
+    "date_publication": "2026-12-08",
+    "date_debut": null,
+    "first_seen": "2026-12-10T20:41:18Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:c2a1381f8dda": {
     "id": "lba:c2a1381f8dda",
@@ -5540,8 +5630,8 @@
     "date_publication": "2026-10-28",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-10T20:41:18Z",
+    "active": false
   },
   "lba:ca2ed06d2e0e": {
     "id": "lba:ca2ed06d2e0e",
@@ -5704,6 +5794,24 @@
     "first_seen": "2026-10-30T11:14:56Z",
     "closed_at": "2026-11-20T13:54:34Z",
     "active": false
+  },
+  "lba:d299d15d0113": {
+    "id": "lba:d299d15d0113",
+    "source": "lba",
+    "entreprise": "LEGALLAIS",
+    "intitule": "Assistant Data Scientist - Machine Learning H/F",
+    "ville": "14200 Hérouville-Saint-Clair",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=HbdDFG&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85739281.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85739281",
+    "categorie": "Data & IA",
+    "date_publication": "2026-11-20",
+    "date_debut": null,
+    "first_seen": "2026-12-10T20:41:18Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:d305c67f945d": {
     "id": "lba:d305c67f945d",
