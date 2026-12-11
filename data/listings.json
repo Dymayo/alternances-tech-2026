@@ -554,8 +554,8 @@
     "date_publication": "2026-12-05",
     "date_debut": null,
     "first_seen": "2026-12-06T14:16:17Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-11T21:49:45Z",
+    "active": false
   },
   "lba:14c10b17bb12": {
     "id": "lba:14c10b17bb12",
@@ -644,8 +644,8 @@
     "date_publication": "2026-11-10",
     "date_debut": null,
     "first_seen": "2026-12-10T20:41:18Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-11T21:49:45Z"
   },
   "lba:1629de23c70d": {
     "id": "lba:1629de23c70d",
@@ -662,8 +662,8 @@
     "date_publication": "2026-12-09",
     "date_debut": "2027-01-04",
     "first_seen": "2026-12-10T20:41:18Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:166786a716c5": {
     "id": "lba:166786a716c5",
@@ -1346,8 +1346,8 @@
     "date_publication": "2026-09-22",
     "date_debut": "2026-11-16",
     "first_seen": "2026-09-23T09:49:29Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-11T21:49:45Z",
+    "active": false
   },
   "lba:2e7d24b660cc": {
     "id": "lba:2e7d24b660cc",
@@ -1886,8 +1886,8 @@
     "date_publication": "2026-11-23",
     "date_debut": null,
     "first_seen": "2026-11-27T14:50:10Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-11T21:49:45Z",
+    "active": false
   },
   "lba:416051c6776b": {
     "id": "lba:416051c6776b",
@@ -2195,6 +2195,24 @@
     "closed_at": "2026-11-27T14:50:10Z",
     "active": false
   },
+  "lba:4e6d688bcfe0": {
+    "id": "lba:4e6d688bcfe0",
+    "source": "lba",
+    "entreprise": "DOCUNEXT",
+    "intitule": "Alternant(e) Chef de Projet",
+    "ville": "97232 Le Lamentin",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b1a819c7350239bcf4517aa/alternant-e-chef-de-projet",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-12-10",
+    "date_debut": null,
+    "first_seen": "2026-12-11T21:49:45Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:4eb2067b57cf": {
     "id": "lba:4eb2067b57cf",
     "source": "lba",
@@ -2480,8 +2498,8 @@
     "date_publication": "2026-12-01",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": "2026-12-07T16:45:57Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:55e191afad43": {
     "id": "lba:55e191afad43",
@@ -2804,8 +2822,8 @@
     "date_publication": "2026-11-12",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-11T21:49:45Z",
+    "active": false
   },
   "lba:5db104288017": {
     "id": "lba:5db104288017",
@@ -4586,8 +4604,8 @@
     "date_publication": "2026-12-09",
     "date_debut": "2027-01-04",
     "first_seen": "2026-12-10T20:41:18Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:9b7410674f77": {
     "id": "lba:9b7410674f77",
@@ -4977,13 +4995,13 @@
     "niveau": "",
     "duree_mois": 12,
     "teletravail": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JTJR",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b16726af06e1d7814c436f1/technicien-technicienne-support-logiciel",
     "categorie": "Développement",
     "date_publication": "2026-12-08",
     "date_debut": null,
     "first_seen": "2026-12-09T18:45:13Z",
-    "active": false,
-    "closed_at": "2026-12-10T20:41:18Z"
+    "closed_at": null,
+    "active": true
   },
   "lba:ace71bf1a41b": {
     "id": "lba:ace71bf1a41b",
@@ -5162,8 +5180,8 @@
     "date_publication": "2026-12-07",
     "date_debut": null,
     "first_seen": "2026-12-08T16:25:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-11T21:49:45Z",
+    "active": false
   },
   "lba:b22b33f1ae87": {
     "id": "lba:b22b33f1ae87",
@@ -5288,8 +5306,8 @@
     "date_publication": "2026-12-09",
     "date_debut": "2026-12-09",
     "first_seen": "2026-12-10T20:41:18Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:b7d6dd1ffbb9": {
     "id": "lba:b7d6dd1ffbb9",
@@ -5414,8 +5432,8 @@
     "date_publication": "2026-12-08",
     "date_debut": null,
     "first_seen": "2026-12-10T20:41:18Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-11T21:49:45Z"
   },
   "lba:c2a1381f8dda": {
     "id": "lba:c2a1381f8dda",
@@ -5810,8 +5828,8 @@
     "date_publication": "2026-11-20",
     "date_debut": null,
     "first_seen": "2026-12-10T20:41:18Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-11T21:49:45Z"
   },
   "lba:d305c67f945d": {
     "id": "lba:d305c67f945d",
