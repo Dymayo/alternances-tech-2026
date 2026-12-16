@@ -1,4 +1,22 @@
 {
+  "lba:01eed457b1e5": {
+    "id": "lba:01eed457b1e5",
+    "source": "lba",
+    "entreprise": "LABORATOIRES S V R",
+    "intitule": "Apprenti.e Technicien Help Desk",
+    "ville": "91220 Le Plessis-Pâté",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6b21c7124a20adeb8548f6a6/apprenti-e-technicien-help-desk",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-14",
+    "date_debut": null,
+    "first_seen": "2026-12-16T15:52:18Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:0215d8004d52": {
     "id": "lba:0215d8004d52",
     "source": "lba",
@@ -305,24 +323,6 @@
     "closed_at": "2026-11-02T13:16:06Z",
     "active": false
   },
-  "lba:0ca8aaa668c1": {
-    "id": "lba:0ca8aaa668c1",
-    "source": "lba",
-    "entreprise": "REDSUP",
-    "intitule": "Ingénieur Cybersécurité (H/F) – Alternance",
-    "ville": "75001 Paris",
-    "contrat": "indifferent",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.meteojob.com/jobs/57788058?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-29",
-    "date_debut": null,
-    "first_seen": "2026-10-30T11:14:56Z",
-    "closed_at": "2026-11-01T11:45:19Z",
-    "active": false
-  },
   "lba:0cd312a0d15d": {
     "id": "lba:0cd312a0d15d",
     "source": "lba",
@@ -465,24 +465,6 @@
     "date_debut": null,
     "first_seen": "2026-10-29T03:07:42Z",
     "closed_at": "2026-12-16T00:59:03Z",
-    "active": false
-  },
-  "lba:1442293a0632": {
-    "id": "lba:1442293a0632",
-    "source": "lba",
-    "entreprise": "BEMING",
-    "intitule": "ALTERNANT — INTELLIGENCE ARTIFICIELLE ET AUTOMATISATION DES MÉTIERS",
-    "ville": "3 AVENUE DE LA BALTIQUE 91140 VILLEBON-SUR-YVETTE",
-    "contrat": "apprentissage",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae204b9149b034bd0564da4/alternant-intelligence-artificielle-et-automatisation-des-métiers",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-28",
-    "date_debut": "2026-10-28",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-01T11:45:19Z",
     "active": false
   },
   "lba:149d4bebd27f": {
@@ -700,6 +682,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-29T14:00:54Z",
     "active": false
+  },
+  "lba:188569c5d2ff": {
+    "id": "lba:188569c5d2ff",
+    "source": "lba",
+    "entreprise": "ELECTRICITE INDUSTRIELLE J. P. FAUCHE",
+    "intitule": "Data Scientist H/F",
+    "ville": "82000 Montauban",
+    "contrat": "indifferent",
+    "niveau": "BTS, DEUST (Bac+2)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=N8qCYb&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F86237362.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D86237362",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-07",
+    "date_debut": null,
+    "first_seen": "2026-12-16T15:52:18Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:18bfd2b4c171": {
     "id": "lba:18bfd2b4c171",
@@ -1025,24 +1025,6 @@
     "closed_at": "2026-12-10T20:41:18Z",
     "active": false
   },
-  "lba:28344ee83cae": {
-    "id": "lba:28344ee83cae",
-    "source": "lba",
-    "entreprise": "LUKLA",
-    "intitule": "Pmo Transformation &amp; Performance H/F",
-    "ville": "75001 Paris",
-    "contrat": "indifferent",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=pJ4gvN&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83296625.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D83296625",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-11",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-01T11:45:19Z",
-    "active": false
-  },
   "lba:285e23ae131e": {
     "id": "lba:285e23ae131e",
     "source": "lba",
@@ -1130,8 +1112,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:2c430120a45f": {
     "id": "lba:2c430120a45f",
@@ -1204,24 +1186,6 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-18T13:44:10Z",
     "active": false
-  },
-  "lba:2d9d2fcf6ec0": {
-    "id": "lba:2d9d2fcf6ec0",
-    "source": "lba",
-    "entreprise": "MICROEJ",
-    "intitule": "Alternance Administrateur Système et Réseau H/F",
-    "ville": "44000 Nantes",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 36,
-    "teletravail": "hybride",
-    "url": "https://r.holeest.com/redirect?jd_token=CgcoVI&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84970353.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84970353",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-30",
-    "date_debut": null,
-    "first_seen": "2026-10-31T10:47:50Z",
-    "active": false,
-    "closed_at": "2026-11-01T11:45:19Z"
   },
   "lba:2e3d0b07ecc8": {
     "id": "lba:2e3d0b07ecc8",
@@ -2012,8 +1976,8 @@
     "date_publication": "2026-11-18",
     "date_debut": null,
     "first_seen": "2026-11-19T14:13:02Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:4ce8793d3666": {
     "id": "lba:4ce8793d3666",
@@ -2364,34 +2328,16 @@
     "intitule": "Stagiaire en Apprentissage Automatique - été 2027 H/F",
     "ville": "11290 Montréal",
     "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "niveau": "",
     "duree_mois": null,
     "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=tXeqML&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84165395.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84165395",
+    "url": "https://r.holeest.com/redirect?jd_token=Ndt6fU&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84165395.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84165395",
     "categorie": "Data & IA",
-    "date_publication": "2026-11-06",
+    "date_publication": "2026-12-14",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-28T13:59:04Z",
-    "active": false
-  },
-  "lba:5722b6b580dd": {
-    "id": "lba:5722b6b580dd",
-    "source": "lba",
-    "entreprise": "service rh",
-    "intitule": "Technicien systèmes et réseaux (H/F)",
-    "ville": "53000 Laval",
-    "contrat": "professionnalisation",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "http://app.mytalentplug.com/description-offre.aspx?ojid=vwNucJAUuO0OjX4cjGH9HQ==",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-29",
-    "date_debut": null,
-    "first_seen": "2026-10-30T11:14:56Z",
-    "closed_at": "2026-11-01T11:45:19Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:5743609b71a8": {
     "id": "lba:5743609b71a8",
@@ -2534,8 +2480,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:58f456306224": {
     "id": "lba:58f456306224",
@@ -2624,8 +2570,8 @@
     "date_publication": "2026-11-30",
     "date_debut": null,
     "first_seen": "2026-12-01T23:37:37Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:5c36a9f78cd3": {
     "id": "lba:5c36a9f78cd3",
@@ -2912,8 +2858,8 @@
     "date_publication": "2026-11-16",
     "date_debut": null,
     "first_seen": "2026-11-19T14:13:02Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:65a9570daba3": {
     "id": "lba:65a9570daba3",
@@ -2930,8 +2876,8 @@
     "date_publication": "2026-12-14",
     "date_debut": "2026-12-14",
     "first_seen": "2026-12-16T00:59:03Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:6760d31f86f4": {
     "id": "lba:6760d31f86f4",
@@ -3308,8 +3254,8 @@
     "date_publication": "2026-12-14",
     "date_debut": null,
     "first_seen": "2026-12-16T00:59:03Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-16T15:52:18Z"
   },
   "lba:762f09fb1e86": {
     "id": "lba:762f09fb1e86",
@@ -3524,8 +3470,8 @@
     "date_publication": "2026-12-08",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:8214f8819a9c": {
     "id": "lba:8214f8819a9c",
@@ -3543,24 +3489,6 @@
     "date_debut": "2026-11-30",
     "first_seen": "2026-12-01T23:37:37Z",
     "closed_at": "2026-12-10T20:41:18Z",
-    "active": false
-  },
-  "lba:82c20c0a107d": {
-    "id": "lba:82c20c0a107d",
-    "source": "lba",
-    "entreprise": "CARREFOUR",
-    "intitule": "Chef de Projet Travaux Aménagement (F/H)- ALTERNANCE",
-    "ville": "02130 Dravegny",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/informatique-internet-et-telecommunication/dravegny/chef-de-projet-travaux-aménagement-f-h-alternance-902204285",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-01",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-01T11:45:19Z",
     "active": false
   },
   "lba:82e186659dfb": {
@@ -3597,24 +3525,6 @@
     "date_debut": null,
     "first_seen": "2026-10-30T11:14:56Z",
     "closed_at": "2026-11-29T14:00:54Z",
-    "active": false
-  },
-  "lba:8396725010f8": {
-    "id": "lba:8396725010f8",
-    "source": "lba",
-    "entreprise": "Sorbonne Université",
-    "intitule": "Apprenti en électromagnétisme et métasurfaces variables dans le temps pour les communications spatiales F/H (réf. GeePs-A-3)",
-    "ville": "75005 Paris 5e Arrondissement",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprenti-en-electromagnetisme-et-metasurfaces-variables-dans-le-temps-pour-les-communications",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-09-15",
-    "date_debut": "2026-12-14",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-01T11:45:19Z",
     "active": false
   },
   "lba:843a35feb0b2": {
@@ -3794,8 +3704,8 @@
     "date_publication": "2026-11-18",
     "date_debut": "2026-12-03",
     "first_seen": "2026-10-17T09:06:19Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:88ee3ae47839": {
     "id": "lba:88ee3ae47839",
@@ -4352,8 +4262,8 @@
     "date_publication": "2026-11-25",
     "date_debut": null,
     "first_seen": "2026-11-26T14:51:44Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:9d3c55f51a71": {
     "id": "lba:9d3c55f51a71",
@@ -4913,6 +4823,24 @@
     "closed_at": "2026-12-08T16:25:58Z",
     "active": false
   },
+  "lba:b194f6410dff": {
+    "id": "lba:b194f6410dff",
+    "source": "lba",
+    "entreprise": "TEAM EMPLOI",
+    "intitule": "Alternant Informatique H/F",
+    "ville": "89000 Auxerre",
+    "contrat": "indifferent",
+    "niveau": "BTS, DEUST (Bac+2)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://r.holeest.com/redirect?jd_token=HWQu11&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85865655.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85865655",
+    "categorie": "Développement",
+    "date_publication": "2026-11-25",
+    "date_debut": null,
+    "first_seen": "2026-12-16T15:52:18Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:b209ee888d65": {
     "id": "lba:b209ee888d65",
     "source": "lba",
@@ -5252,8 +5180,8 @@
     "date_publication": "2026-12-14",
     "date_debut": null,
     "first_seen": "2026-12-16T00:59:03Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:c64de63b13f3": {
     "id": "lba:c64de63b13f3",
@@ -5342,8 +5270,8 @@
     "date_publication": "2026-12-07",
     "date_debut": null,
     "first_seen": "2026-12-08T16:25:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:c9270cab323e": {
     "id": "lba:c9270cab323e",
@@ -5558,8 +5486,8 @@
     "date_publication": "2026-12-14",
     "date_debut": "2026-11-30",
     "first_seen": "2026-12-16T00:59:03Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:d28ed4978968": {
     "id": "lba:d28ed4978968",
@@ -6296,8 +6224,8 @@
     "date_publication": "2026-10-14",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:eaf005857fb9": {
     "id": "lba:eaf005857fb9",
@@ -6656,8 +6584,8 @@
     "date_publication": "2026-10-14",
     "date_debut": null,
     "first_seen": "2026-10-15T09:41:19Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-16T15:52:18Z",
+    "active": false
   },
   "lba:fa241381b935": {
     "id": "lba:fa241381b935",
