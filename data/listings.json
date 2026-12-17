@@ -14,8 +14,8 @@
     "date_publication": "2026-12-14",
     "date_debut": null,
     "first_seen": "2026-12-16T15:52:18Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-17T11:31:04Z"
   },
   "lba:0215d8004d52": {
     "id": "lba:0215d8004d52",
@@ -50,8 +50,8 @@
     "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:029ef25170eb": {
     "id": "lba:029ef25170eb",
@@ -68,8 +68,8 @@
     "date_publication": "2026-12-01",
     "date_debut": null,
     "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:02dd9a8f9fc2": {
     "id": "lba:02dd9a8f9fc2",
@@ -104,8 +104,8 @@
     "date_publication": "2026-12-04",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:04f64084b7ac": {
     "id": "lba:04f64084b7ac",
@@ -122,8 +122,8 @@
     "date_publication": "2026-12-13",
     "date_debut": null,
     "first_seen": "2026-10-15T09:41:19Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:05054b7692d1": {
     "id": "lba:05054b7692d1",
@@ -158,8 +158,8 @@
     "date_publication": "2026-11-22",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:05cb80480ce1": {
     "id": "lba:05cb80480ce1",
@@ -176,8 +176,8 @@
     "date_publication": "2026-12-06",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:06236d6c1cba": {
     "id": "lba:06236d6c1cba",
@@ -248,8 +248,8 @@
     "date_publication": "2026-11-30",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:081673b4c4a7": {
     "id": "lba:081673b4c4a7",
@@ -356,8 +356,8 @@
     "date_publication": null,
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-12-07T16:45:57Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:104bfda0cad9": {
     "id": "lba:104bfda0cad9",
@@ -662,8 +662,8 @@
     "date_publication": "2026-12-11",
     "date_debut": null,
     "first_seen": "2026-12-12T20:31:13Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:18843f809a1b": {
     "id": "lba:18843f809a1b",
@@ -698,8 +698,8 @@
     "date_publication": "2026-12-07",
     "date_debut": null,
     "first_seen": "2026-12-16T15:52:18Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-17T11:31:04Z"
   },
   "lba:18bfd2b4c171": {
     "id": "lba:18bfd2b4c171",
@@ -842,8 +842,8 @@
     "date_publication": "2026-11-20",
     "date_debut": null,
     "first_seen": "2026-11-21T13:18:11Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:1f83a3096b5a": {
     "id": "lba:1f83a3096b5a",
@@ -986,8 +986,8 @@
     "date_publication": "2026-12-06",
     "date_debut": null,
     "first_seen": "2026-12-07T16:45:57Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:27c387cd1274": {
     "id": "lba:27c387cd1274",
@@ -1004,8 +1004,8 @@
     "date_publication": "2026-12-07",
     "date_debut": null,
     "first_seen": "2026-12-08T16:25:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:27de1719f9f7": {
     "id": "lba:27de1719f9f7",
@@ -1058,8 +1058,8 @@
     "date_publication": "2026-12-12",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:2a9bd9f5bf12": {
     "id": "lba:2a9bd9f5bf12",
@@ -1220,8 +1220,8 @@
     "date_publication": "2026-11-23",
     "date_debut": null,
     "first_seen": "2026-11-24T15:38:30Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:2f061554b34c": {
     "id": "lba:2f061554b34c",
@@ -1472,8 +1472,8 @@
     "date_publication": "2026-11-22",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:3ab8e1b99ce2": {
     "id": "lba:3ab8e1b99ce2",
@@ -1490,8 +1490,8 @@
     "date_publication": "2026-12-13",
     "date_debut": null,
     "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:3abc4d56710b": {
     "id": "lba:3abc4d56710b",
@@ -2300,8 +2300,8 @@
     "date_publication": "2026-12-01",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:55e191afad43": {
     "id": "lba:55e191afad43",
@@ -2336,8 +2336,8 @@
     "date_publication": "2026-12-14",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:5743609b71a8": {
     "id": "lba:5743609b71a8",
@@ -2408,8 +2408,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:582fbb00618a": {
     "id": "lba:582fbb00618a",
@@ -2696,8 +2696,8 @@
     "date_publication": "2026-11-20",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:62acf5fa570f": {
     "id": "lba:62acf5fa570f",
@@ -2876,8 +2876,8 @@
     "date_publication": "2026-12-14",
     "date_debut": "2026-12-14",
     "first_seen": "2026-12-16T00:59:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:6760d31f86f4": {
     "id": "lba:6760d31f86f4",
@@ -3002,8 +3002,8 @@
     "date_publication": "2026-12-11",
     "date_debut": null,
     "first_seen": "2026-10-31T10:47:50Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:6d4504594c9e": {
     "id": "lba:6d4504594c9e",
@@ -3056,8 +3056,8 @@
     "date_publication": "2026-12-07",
     "date_debut": null,
     "first_seen": "2026-10-31T10:47:50Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:6e7b7f18725e": {
     "id": "lba:6e7b7f18725e",
@@ -3146,8 +3146,8 @@
     "date_publication": "2026-12-02",
     "date_debut": null,
     "first_seen": "2026-12-04T05:48:45Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:71fef30414ea": {
     "id": "lba:71fef30414ea",
@@ -3362,8 +3362,8 @@
     "date_publication": "2026-11-20",
     "date_debut": null,
     "first_seen": "2026-11-21T13:18:11Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:7d32927eee4c": {
     "id": "lba:7d32927eee4c",
@@ -3416,8 +3416,8 @@
     "date_publication": "2026-11-22",
     "date_debut": null,
     "first_seen": "2026-11-27T14:50:10Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:7d9cd49d4fad": {
     "id": "lba:7d9cd49d4fad",
@@ -3560,8 +3560,8 @@
     "date_publication": "2026-10-30",
     "date_debut": null,
     "first_seen": "2026-11-03T12:41:33Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:85c24bdd3f7f": {
     "id": "lba:85c24bdd3f7f",
@@ -3920,8 +3920,8 @@
     "date_publication": "2026-11-22",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:912663d7f6d8": {
     "id": "lba:912663d7f6d8",
@@ -3938,8 +3938,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-19T14:13:02Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:923121e2b86c": {
     "id": "lba:923121e2b86c",
@@ -3956,8 +3956,8 @@
     "date_publication": "2026-11-30",
     "date_debut": null,
     "first_seen": "2026-12-01T23:37:37Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:92f1efc2f2a0": {
     "id": "lba:92f1efc2f2a0",
@@ -4046,8 +4046,8 @@
     "date_publication": "2026-12-11",
     "date_debut": null,
     "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:95bfd02cd70d": {
     "id": "lba:95bfd02cd70d",
@@ -4244,8 +4244,8 @@
     "date_publication": "2026-12-09",
     "date_debut": "2027-01-04",
     "first_seen": "2026-12-10T20:41:18Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:9b7410674f77": {
     "id": "lba:9b7410674f77",
@@ -4478,8 +4478,8 @@
     "date_publication": "2026-11-19",
     "date_debut": null,
     "first_seen": "2026-11-22T13:09:47Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:a50c837c93c9": {
     "id": "lba:a50c837c93c9",
@@ -4622,8 +4622,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:ab75b09000d5": {
     "id": "lba:ab75b09000d5",
@@ -4838,8 +4838,8 @@
     "date_publication": "2026-11-25",
     "date_debut": null,
     "first_seen": "2026-12-16T15:52:18Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-17T11:31:04Z"
   },
   "lba:b209ee888d65": {
     "id": "lba:b209ee888d65",
@@ -4858,6 +4858,24 @@
     "first_seen": "2026-12-08T16:25:58Z",
     "closed_at": "2026-12-11T21:49:45Z",
     "active": false
+  },
+  "lba:b21cc6639250": {
+    "id": "lba:b21cc6639250",
+    "source": "lba",
+    "entreprise": "FM Logistic",
+    "intitule": "FM Logistic - Informaticien / Informaticienne (H/F)",
+    "ville": "77610 Fontenay-Trésigny",
+    "contrat": "professionnalisation",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://recrutement.fmlogistic.com/fr/annonce/4739547-informaticien-infrastructure-hf-77610-fontenay-tresigny?s_o=France+Travail&s_b=DigitalRecruiters",
+    "categorie": "Cybersécurité",
+    "date_publication": "2026-12-16",
+    "date_debut": null,
+    "first_seen": "2026-12-17T11:31:04Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:b22b33f1ae87": {
     "id": "lba:b22b33f1ae87",
@@ -4946,8 +4964,8 @@
     "date_publication": "2026-11-17",
     "date_debut": null,
     "first_seen": "2026-11-18T13:44:10Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:b6d4a70eedf5": {
     "id": "lba:b6d4a70eedf5",
@@ -5144,8 +5162,8 @@
     "date_publication": "2026-11-19",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:c5879ecceadb": {
     "id": "lba:c5879ecceadb",
@@ -5162,8 +5180,8 @@
     "date_publication": "2026-12-04",
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:c59ab89569be": {
     "id": "lba:c59ab89569be",
@@ -5468,8 +5486,8 @@
     "date_publication": "2026-11-28",
     "date_debut": null,
     "first_seen": "2026-11-29T14:00:54Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:d248613c69fb": {
     "id": "lba:d248613c69fb",
@@ -5486,8 +5504,8 @@
     "date_publication": "2026-12-14",
     "date_debut": "2026-11-30",
     "first_seen": "2026-12-16T00:59:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:d28ed4978968": {
     "id": "lba:d28ed4978968",
@@ -5576,8 +5594,8 @@
     "date_publication": "2026-11-26",
     "date_debut": null,
     "first_seen": "2026-11-27T14:50:10Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:d4f7f494a9ef": {
     "id": "lba:d4f7f494a9ef",
@@ -5864,8 +5882,8 @@
     "date_publication": "2026-11-29",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:ded872be3970": {
     "id": "lba:ded872be3970",
@@ -6332,8 +6350,8 @@
     "date_publication": "2026-11-30",
     "date_debut": null,
     "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:ec66ad838c28": {
     "id": "lba:ec66ad838c28",
@@ -6494,8 +6512,8 @@
     "date_publication": "2026-12-06",
     "date_debut": null,
     "first_seen": "2026-11-23T15:46:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:f62aa6104193": {
     "id": "lba:f62aa6104193",
@@ -6638,8 +6656,8 @@
     "date_publication": "2026-12-08",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-17T11:31:04Z",
+    "active": false
   },
   "lba:fdf9c0280783": {
     "id": "lba:fdf9c0280783",
