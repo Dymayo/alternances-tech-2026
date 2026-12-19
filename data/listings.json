@@ -212,8 +212,8 @@
     "date_publication": "2026-11-18",
     "date_debut": null,
     "first_seen": "2026-11-20T13:54:34Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-19T10:32:29Z",
+    "active": false
   },
   "lba:080a31bb1efc": {
     "id": "lba:080a31bb1efc",
@@ -322,6 +322,24 @@
     "first_seen": "2026-11-27T14:50:10Z",
     "active": false,
     "closed_at": "2026-11-28T13:59:04Z"
+  },
+  "lba:115260fa5a5b": {
+    "id": "lba:115260fa5a5b",
+    "source": "lba",
+    "entreprise": "ELIKEN SERVICES",
+    "intitule": "Ingénieur / Ingénieure logiciel",
+    "ville": "4 Place des Arts 74200 Thonon-les-Bains",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b2540bdb77b4556594203b0",
+    "categorie": "Développement",
+    "date_publication": "2026-12-18",
+    "date_debut": "2027-09-01",
+    "first_seen": "2026-12-19T10:32:29Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:11cc493892d4": {
     "id": "lba:11cc493892d4",
@@ -590,8 +608,8 @@
     "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-12-03T04:44:49Z",
-    "closed_at": "2026-12-18T11:01:33Z",
-    "active": false
+    "closed_at": null,
+    "active": true
   },
   "lba:17c9b56e134f": {
     "id": "lba:17c9b56e134f",
@@ -610,6 +628,24 @@
     "first_seen": "2026-12-12T20:31:13Z",
     "closed_at": "2026-12-17T11:31:04Z",
     "active": false
+  },
+  "lba:181c03191bab": {
+    "id": "lba:181c03191bab",
+    "source": "lba",
+    "entreprise": "SOPRA STERIA GROUP",
+    "intitule": "Alternance - Développeur/se Back Java - Transport - Aix-en-Provence",
+    "ville": "Chemin du Serre 13290 Aix-en-Provence",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167386429-alternance-developpeur-se-back-java-transport-aix-en-provence-?oga=true",
+    "categorie": "Développement",
+    "date_publication": "2026-12-18",
+    "date_debut": null,
+    "first_seen": "2026-12-19T10:32:29Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:18843f809a1b": {
     "id": "lba:18843f809a1b",
@@ -1310,8 +1346,8 @@
     "date_publication": "2026-12-17",
     "date_debut": null,
     "first_seen": "2026-12-18T11:01:33Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:34e9b5c9c894": {
     "id": "lba:34e9b5c9c894",
@@ -1600,6 +1636,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-11T12:31:45Z",
     "active": false
+  },
+  "lba:3ea95dba450c": {
+    "id": "lba:3ea95dba450c",
+    "source": "lba",
+    "entreprise": "IP ENERGY",
+    "intitule": "Administrateur / Administratrice systèmes et réseaux",
+    "ville": "AVENUE D’ARMENIE 13120 GARDANNE",
+    "contrat": "apprentissage",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b25051cc1b7c9a2b4a900ca/administrateur-administratrice-systèmes-et-réseaux",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-18",
+    "date_debut": "2026-12-18",
+    "first_seen": "2026-12-19T10:32:29Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:3fab36374822": {
     "id": "lba:3fab36374822",
@@ -2321,24 +2375,6 @@
     "closed_at": "2026-12-17T11:31:04Z",
     "active": false
   },
-  "lba:582fbb00618a": {
-    "id": "lba:582fbb00618a",
-    "source": "lba",
-    "entreprise": "Link Consulting",
-    "intitule": "Ingénieur Linux / Kubernetes / DevOps Sécurisé (H/F) CDI Toulon (83)",
-    "ville": "83000 Toulon",
-    "contrat": "professionnalisation",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://jobaffinity.fr/apply/szov6gqrqwtzcgctkq?src=FranceTravail%20API",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-27",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
-    "active": false
-  },
   "lba:58759df701af": {
     "id": "lba:58759df701af",
     "source": "lba",
@@ -2355,24 +2391,6 @@
     "date_debut": null,
     "first_seen": "2026-12-12T20:31:13Z",
     "closed_at": "2026-12-16T00:59:03Z",
-    "active": false
-  },
-  "lba:587d5289db27": {
-    "id": "lba:587d5289db27",
-    "source": "lba",
-    "entreprise": "HELLOWORK",
-    "intitule": "Gestionnaire Data - Qualite &amp; Integration H/F",
-    "ville": "75001 Paris",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=uQyInn&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84110311.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84110311",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-05",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
     "active": false
   },
   "lba:588a148c1c58": {
@@ -2788,24 +2806,6 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:6836cc660758": {
-    "id": "lba:6836cc660758",
-    "source": "lba",
-    "entreprise": "CENTRE REGIONAL OEUVRES UNIV SCOLAIRES",
-    "intitule": "Gestionnaire de données alimentaires et nutritionnelles (H/F)",
-    "ville": "31 AVENUE JULES FERRY 13100 AIX-EN-PROVENCE",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ad5d7651f0749091ffac69f/gestionnaire-de-données-alimentaires-et-nutritionnelles-h-f",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-19",
-    "date_debut": "2026-12-07",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
-    "active": false
   },
   "lba:688b9ffd7bd7": {
     "id": "lba:688b9ffd7bd7",
@@ -3257,6 +3257,24 @@
     "closed_at": "2026-12-17T11:31:04Z",
     "active": false
   },
+  "lba:7d202e8e9fa8": {
+    "id": "lba:7d202e8e9fa8",
+    "source": "lba",
+    "entreprise": "ELIKEN SERVICES",
+    "intitule": "Administrateur / Administratrice de systèmes d'information (SI)",
+    "ville": "4 Place des Arts 74200 Thonon-les-Bains",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://hub-alternance.opcoep.fr/jeune/je-cherche-un-emploi/offre-emploi/6b254056b77b4556594203ac",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-18",
+    "date_debut": "2027-09-01",
+    "first_seen": "2026-12-19T10:32:29Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:7d32927eee4c": {
     "id": "lba:7d32927eee4c",
     "source": "lba",
@@ -3527,24 +3545,6 @@
     "active": false,
     "closed_at": "2026-12-04T05:48:45Z"
   },
-  "lba:86f6be61f091": {
-    "id": "lba:86f6be61f091",
-    "source": "lba",
-    "entreprise": "HELLOWORK",
-    "intitule": "Alternance Développement de Logiciels Internes H/F",
-    "ville": "04200 Sisteron",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "hybride",
-    "url": "https://r.holeest.com/redirect?jd_token=pKTDVm&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83695627.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D83695627",
-    "categorie": "Développement",
-    "date_publication": "2026-10-23",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
-    "active": false
-  },
   "lba:8703545ffeba": {
     "id": "lba:8703545ffeba",
     "source": "lba",
@@ -3562,6 +3562,24 @@
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-16T13:27:12Z",
     "active": false
+  },
+  "lba:87c74d8c82d7": {
+    "id": "lba:87c74d8c82d7",
+    "source": "lba",
+    "entreprise": "YURI &amp; NEIL",
+    "intitule": "Alternance Analytics Engineer F/H",
+    "ville": "92300 Levallois-Perret",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "hybride",
+    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180014104W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-17",
+    "date_debut": null,
+    "first_seen": "2026-12-19T10:32:29Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:87cd7492b46d": {
     "id": "lba:87cd7492b46d",
@@ -3722,8 +3740,8 @@
     "date_publication": "2026-11-18",
     "date_debut": null,
     "first_seen": "2026-11-24T15:38:30Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-19T10:32:29Z",
+    "active": false
   },
   "lba:8d423c61c680": {
     "id": "lba:8d423c61c680",
@@ -4064,8 +4082,8 @@
     "date_publication": "2026-10-21",
     "date_debut": "2026-10-21",
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-19T10:32:29Z",
+    "active": false
   },
   "lba:9990eba34825": {
     "id": "lba:9990eba34825",
@@ -4389,24 +4407,6 @@
     "date_debut": null,
     "first_seen": "2026-12-12T20:31:13Z",
     "closed_at": "2026-12-16T00:59:03Z",
-    "active": false
-  },
-  "lba:a530c9eab3e6": {
-    "id": "lba:a530c9eab3e6",
-    "source": "lba",
-    "entreprise": "HOLDING MALAKOFF HUMANIS",
-    "intitule": "Alternant Chef de Projet H/F",
-    "ville": "92240 Malakoff",
-    "contrat": "indifferent",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=pJ8B9B&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F80663497.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D80663497",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-26",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
     "active": false
   },
   "lba:a60993020e58": {
@@ -4805,24 +4805,6 @@
     "closed_at": "2026-11-18T13:44:10Z",
     "active": false
   },
-  "lba:b4989cb675ce": {
-    "id": "lba:b4989cb675ce",
-    "source": "lba",
-    "entreprise": "Direction générale du trésor",
-    "intitule": "Apprenti(e) Ingénieur(e) système, réseaux et DevOps",
-    "ville": "75012 Paris 12e Arrondissement",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-ingenieure-systeme-reseaux-et-devops-1",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-27",
-    "date_debut": "2026-11-14",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
-    "active": false
-  },
   "lba:b52e8b7ff82f": {
     "id": "lba:b52e8b7ff82f",
     "source": "lba",
@@ -5074,24 +5056,6 @@
     "first_seen": "2026-12-16T00:59:03Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:c64de63b13f3": {
-    "id": "lba:c64de63b13f3",
-    "source": "lba",
-    "entreprise": "HELLOWORK",
-    "intitule": "HR Analytics Apprentice H/F",
-    "ville": "92110 Clichy",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=uQrLKL&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84236715.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84236715",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-08",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
-    "active": false
   },
   "lba:c67dd6cb9815": {
     "id": "lba:c67dd6cb9815",
@@ -5468,8 +5432,8 @@
     "date_publication": "2026-12-17",
     "date_debut": "2027-03-01",
     "first_seen": "2026-12-18T11:01:33Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:d4ee7c20ff5e": {
     "id": "lba:d4ee7c20ff5e",
@@ -5595,24 +5559,6 @@
     "date_debut": "2027-01-04",
     "first_seen": "2026-11-18T13:44:10Z",
     "closed_at": "2026-11-20T13:54:34Z",
-    "active": false
-  },
-  "lba:d8f8268c6366": {
-    "id": "lba:d8f8268c6366",
-    "source": "lba",
-    "entreprise": "HELLOWORK",
-    "intitule": "Concepteur Développeur d'Applications H/F",
-    "ville": "2 Rue de la Mabilais 35000 Rennes",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=uQnMXy&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84236722.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84236722",
-    "categorie": "Développement",
-    "date_publication": "2026-10-08",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-03T12:41:33Z",
     "active": false
   },
   "lba:d927be252df8": {
@@ -6100,24 +6046,6 @@
     "first_seen": "2026-11-13T12:55:51Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:ea06e0f34b4b": {
-    "id": "lba:ea06e0f34b4b",
-    "source": "lba",
-    "entreprise": "ALDES",
-    "intitule": "Apprenti - Sécurité Informatique H/F",
-    "ville": "69200 Vénissieux",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=Chl1Lf&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84973466.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84973466",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-30",
-    "date_debut": null,
-    "first_seen": "2026-10-31T10:47:50Z",
-    "closed_at": "2026-11-03T12:41:33Z",
-    "active": false
   },
   "lba:ea2d4806fdfb": {
     "id": "lba:ea2d4806fdfb",
