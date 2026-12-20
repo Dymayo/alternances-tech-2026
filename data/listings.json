@@ -17,24 +17,6 @@
     "active": false,
     "closed_at": "2026-12-17T11:31:04Z"
   },
-  "lba:0215d8004d52": {
-    "id": "lba:0215d8004d52",
-    "source": "lba",
-    "entreprise": "CARREFOUR HYPERMARCHES",
-    "intitule": "Alternant IA et Excellence Opérationnelle &amp; Digitale E-Commerce H/F",
-    "ville": "91300 Massy",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=zrCL3m&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84617593.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D84617593",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-20",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-04T12:51:34Z",
-    "active": false
-  },
   "lba:022c30d4afee": {
     "id": "lba:022c30d4afee",
     "source": "lba",
@@ -338,8 +320,8 @@
     "date_publication": "2026-12-18",
     "date_debut": "2027-09-01",
     "first_seen": "2026-12-19T10:32:29Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:11cc493892d4": {
     "id": "lba:11cc493892d4",
@@ -644,8 +626,8 @@
     "date_publication": "2026-12-18",
     "date_debut": null,
     "first_seen": "2026-12-19T10:32:29Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:18843f809a1b": {
     "id": "lba:18843f809a1b",
@@ -1652,8 +1634,8 @@
     "date_publication": "2026-12-18",
     "date_debut": "2026-12-18",
     "first_seen": "2026-12-19T10:32:29Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:3fab36374822": {
     "id": "lba:3fab36374822",
@@ -1881,7 +1863,7 @@
     "niveau": "Master, titre ingénieur, grande école (Bac+5)",
     "duree_mois": 12,
     "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-analyste-thematique-zone-russie-2",
+    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-analyste-thematique-zone-russie-1",
     "categorie": "Produit, Support & Gestion de projet",
     "date_publication": "2026-10-27",
     "date_debut": "2027-09-14",
@@ -2338,24 +2320,6 @@
     "first_seen": "2026-11-13T12:55:51Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:57d1818eb9fa": {
-    "id": "lba:57d1818eb9fa",
-    "source": "lba",
-    "entreprise": "METALL PARTNERS",
-    "intitule": "Alternant Contrôle de Gestion, Data & Business Intelligence H/F",
-    "ville": "2 RUE DE LA MANSE 69126 BRINDAS",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae46046149b034bd0578d52/alternant-contrôle-de-gestion-data-business-intelligence-h-f",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-30",
-    "date_debut": "2026-10-30",
-    "first_seen": "2026-10-31T10:47:50Z",
-    "closed_at": "2026-11-04T12:51:34Z",
-    "active": false
   },
   "lba:581c29cfaf25": {
     "id": "lba:581c29cfaf25",
@@ -3272,8 +3236,8 @@
     "date_publication": "2026-12-18",
     "date_debut": "2027-09-01",
     "first_seen": "2026-12-19T10:32:29Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:7d32927eee4c": {
     "id": "lba:7d32927eee4c",
@@ -3578,8 +3542,8 @@
     "date_publication": "2026-12-17",
     "date_debut": null,
     "first_seen": "2026-12-19T10:32:29Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:87cd7492b46d": {
     "id": "lba:87cd7492b46d",
@@ -3760,6 +3724,24 @@
     "first_seen": "2026-12-01T23:37:37Z",
     "active": false,
     "closed_at": "2026-12-03T04:44:49Z"
+  },
+  "lba:8e0472fb43ca": {
+    "id": "lba:8e0472fb43ca",
+    "source": "lba",
+    "entreprise": "EDF",
+    "intitule": "Alternance - Ingénieur Data &amp; Performance IT (Power BI / Lean Management) F/H",
+    "ville": "69001 Lyon",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-28534?idOrigine=502",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-19",
+    "date_debut": "2027-02-01",
+    "first_seen": "2026-12-20T10:40:12Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:8e4d2a2f49f1": {
     "id": "lba:8e4d2a2f49f1",
@@ -4769,24 +4751,6 @@
     "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
-  "lba:b2d8d377be5f": {
-    "id": "lba:b2d8d377be5f",
-    "source": "lba",
-    "entreprise": "AMOA",
-    "intitule": "Développeur·se Full Stack (JS/TS) - Alternance - Paris",
-    "ville": "75008 Paris 8e Arrondissement",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://jobs.makesense.org/fr/jobs/amoa-developpeurse-full-stack-jsts-alternance-paris-9N6deI9FPIncywO2eU47?source=api-apprentissage",
-    "categorie": "Développement",
-    "date_publication": "2026-11-02",
-    "date_debut": "2027-02-01",
-    "first_seen": "2026-11-03T12:41:33Z",
-    "active": false,
-    "closed_at": "2026-11-04T12:51:34Z"
-  },
   "lba:b318ef1a4c23": {
     "id": "lba:b318ef1a4c23",
     "source": "lba",
@@ -5399,24 +5363,6 @@
     "closed_at": "2026-11-11T12:31:45Z",
     "active": false
   },
-  "lba:d3fe83388fcd": {
-    "id": "lba:d3fe83388fcd",
-    "source": "lba",
-    "entreprise": "NAVAL GROUP",
-    "intitule": "Alternant - Responsable Applicatif Conception &amp; Industrialisation H/F",
-    "ville": "56100 Lorient",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=v9jaeL&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84260674.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84260674",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-09",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-04T12:51:34Z",
-    "active": false
-  },
   "lba:d4c90247f63f": {
     "id": "lba:d4c90247f63f",
     "source": "lba",
@@ -5505,24 +5451,6 @@
     "date_debut": null,
     "first_seen": "2026-10-29T03:07:42Z",
     "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
-  "lba:d76deec33107": {
-    "id": "lba:d76deec33107",
-    "source": "lba",
-    "entreprise": "ELECTRICITE DE FRANCE",
-    "intitule": "ALTERNANCE - Ingénieur Automatisme et Informatique Industrielle H/F",
-    "ville": "92400 Courbevoie",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://www.directemploi.com/candidatOffre/54921410?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-    "categorie": "Embarqué & Électronique",
-    "date_publication": "2026-10-14",
-    "date_debut": null,
-    "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": "2026-11-04T12:51:34Z",
     "active": false
   },
   "lba:d7752698d339": {
@@ -5957,24 +5885,6 @@
     "closed_at": "2026-12-12T20:31:13Z",
     "active": false
   },
-  "lba:e5b1a504ba16": {
-    "id": "lba:e5b1a504ba16",
-    "source": "lba",
-    "entreprise": "ERAM INTERSERVICES",
-    "intitule": "Chef de Projet IA - Alternance H/F",
-    "ville": "49110 Montrevault-sur-Èvre",
-    "contrat": "indifferent",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 12,
-    "teletravail": "hybride",
-    "url": "https://r.holeest.com/redirect?jd_token=pGWF1M&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F83118190.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D83118190",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-07",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-04T12:51:34Z",
-    "active": false
-  },
   "lba:e6859f68ff79": {
     "id": "lba:e6859f68ff79",
     "source": "lba",
@@ -6209,6 +6119,24 @@
     "active": false,
     "closed_at": "2026-12-04T05:48:45Z"
   },
+  "lba:ef611966d148": {
+    "id": "lba:ef611966d148",
+    "source": "lba",
+    "entreprise": "FRAMATOME",
+    "intitule": "Alternance - Ingénieur Data &amp; Performance IT (Power BI / Lean Management) F/H",
+    "ville": "69001 Lyon",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://framatome-career.talent-soft.com/offre-de-emploi/emploi-alternance-ingenieur-data-performance-it-power-bi-lean-management-f-h_28534.aspx",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-19",
+    "date_debut": null,
+    "first_seen": "2026-12-20T10:40:12Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:f0555c09295a": {
     "id": "lba:f0555c09295a",
     "source": "lba",
@@ -6370,6 +6298,24 @@
     "first_seen": "2026-11-14T11:59:19Z",
     "closed_at": null,
     "active": true
+  },
+  "lba:f8fc8d8e2e87": {
+    "id": "lba:f8fc8d8e2e87",
+    "source": "lba",
+    "entreprise": "SOLOCAL",
+    "intitule": "Alternance — Ingénieur Produit / Data &amp; Expérimentation (F/H)",
+    "ville": "92100 Boulogne-Billancourt",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://solocal.flatchr.io/fr/company/solocal//vacancy/gv4a8d0w84vpkxjr-alternance-ingenieur-produit-data-experimentation-f-h/apply/",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-19",
+    "date_debut": null,
+    "first_seen": "2026-12-20T10:40:12Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:f90c97acbbd6": {
     "id": "lba:f90c97acbbd6",
