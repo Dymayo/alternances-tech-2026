@@ -932,8 +932,8 @@
     "date_publication": "2026-11-19",
     "date_debut": null,
     "first_seen": "2026-12-04T05:48:45Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-22T12:30:05Z",
+    "active": false
   },
   "lba:25ea11abe806": {
     "id": "lba:25ea11abe806",
@@ -1095,24 +1095,6 @@
     "date_debut": null,
     "first_seen": "2026-10-14T09:59:23Z",
     "closed_at": "2026-12-14T22:10:01Z",
-    "active": false
-  },
-  "lba:2c57ad8d70f8": {
-    "id": "lba:2c57ad8d70f8",
-    "source": "lba",
-    "entreprise": "EXELCIA",
-    "intitule": "QA (Automatisation des tests) en alternance F/H",
-    "ville": "97122 Baie-Mahault",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179416218W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-09-14",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-06T12:47:28Z",
     "active": false
   },
   "lba:2d3ac544bb36": {
@@ -1329,24 +1311,6 @@
     "date_debut": null,
     "first_seen": "2026-11-10T13:20:54Z",
     "closed_at": "2026-12-07T16:45:57Z",
-    "active": false
-  },
-  "lba:3643f7c5de85": {
-    "id": "lba:3643f7c5de85",
-    "source": "lba",
-    "entreprise": "MICROEJ",
-    "intitule": "Alternance : Administrateur système et réseau (H/F)",
-    "ville": "44000 Nantes",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ae7c5f7ec4f5594ab46a165/alternance-administrateur-système-et-réseau-h-f",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-30",
-    "date_debut": null,
-    "first_seen": "2026-11-02T13:16:06Z",
-    "closed_at": "2026-11-07T11:35:56Z",
     "active": false
   },
   "lba:3660e539d4bc": {
@@ -2393,24 +2357,6 @@
     "closed_at": "2026-11-28T13:59:04Z",
     "active": false
   },
-  "lba:5a5336913ca1": {
-    "id": "lba:5a5336913ca1",
-    "source": "lba",
-    "entreprise": "SOCIETE COOPERATIVE AGRICOLE AXEREAL",
-    "intitule": "Alternant/Stagiaire Supply Chain Data Analyst H/F",
-    "ville": "45160 Olivet",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 6,
-    "teletravail": "",
-    "url": "https://www.aplitrak.com/?adid=c29waGllLmhhdXRpbi4yMjM1NC4xMzY4MEBheGVyZWFsLmFwbGl0cmFrLmNvbQ",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-09",
-    "date_debut": "2026-11-02",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-07T11:35:56Z",
-    "active": false
-  },
   "lba:5aa27fcea9f3": {
     "id": "lba:5aa27fcea9f3",
     "source": "lba",
@@ -3041,24 +2987,6 @@
     "closed_at": "2026-11-19T14:13:02Z",
     "active": false
   },
-  "lba:7595134a360a": {
-    "id": "lba:7595134a360a",
-    "source": "lba",
-    "entreprise": "CELIO FRANCE",
-    "intitule": "Business Analyst SAP Retail - Alternance F/H",
-    "ville": "93400 Saint-Ouen-sur-Seine",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://www.directemploi.com/candidatOffre/55704625?utm_source=labonnealternance&utm_medium=referral&utm_campaign=La-bonne-alternance",
-    "categorie": "Développement",
-    "date_publication": "2026-10-14",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-06T12:47:28Z",
-    "active": false
-  },
   "lba:75b802fbe909": {
     "id": "lba:75b802fbe909",
     "source": "lba",
@@ -3525,24 +3453,6 @@
     "date_debut": "2026-12-03",
     "first_seen": "2026-10-17T09:06:19Z",
     "closed_at": "2026-12-16T15:52:18Z",
-    "active": false
-  },
-  "lba:88ee3ae47839": {
-    "id": "lba:88ee3ae47839",
-    "source": "lba",
-    "entreprise": "RSM OUEST",
-    "intitule": "Apprenti Technicien Support N1 H/F",
-    "ville": "34470 Pérols",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=D2lq3q&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85100337.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85100337",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-11-03",
-    "date_debut": null,
-    "first_seen": "2026-11-04T12:51:34Z",
-    "closed_at": "2026-11-06T12:47:28Z",
     "active": false
   },
   "lba:895dce1b1679": {
@@ -4133,7 +4043,7 @@
     "teletravail": "",
     "url": "https://www.meteojob.com/jobs/57218907?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
     "categorie": "Développement",
-    "date_publication": "2026-11-27",
+    "date_publication": "2026-12-21",
     "date_debut": null,
     "first_seen": "2026-10-02T10:57:45Z",
     "closed_at": null,
@@ -4282,24 +4192,6 @@
     "first_seen": "2026-12-09T18:45:13Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:a43fda334697": {
-    "id": "lba:a43fda334697",
-    "source": "lba",
-    "entreprise": "MINISTERE DE LA CULTURE",
-    "intitule": "Apprenti Service informatique (H/F)",
-    "ville": "78000 Versailles",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/informatique-internet-et-telecommunication/versailles/apprenti-service-informatique-h-f-367115210",
-    "categorie": "Développement",
-    "date_publication": "2026-10-22",
-    "date_debut": null,
-    "first_seen": "2026-10-24T09:21:25Z",
-    "closed_at": "2026-11-07T11:35:56Z",
-    "active": false
   },
   "lba:a504fe8e3a0a": {
     "id": "lba:a504fe8e3a0a",
@@ -5452,24 +5344,6 @@
     "first_seen": "2026-10-30T11:14:56Z",
     "closed_at": "2026-11-13T12:55:51Z",
     "active": false
-  },
-  "lba:dab0cae6cc97": {
-    "id": "lba:dab0cae6cc97",
-    "source": "lba",
-    "entreprise": "HUB SAFE - SAFESQUARE BY SAMSIC",
-    "intitule": "Apprenti Bac+5 Ingénieur - Data Scientist H/F",
-    "ville": "93290 Tremblay-en-France",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=D6JyRV&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85123185.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Blogistique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85123185",
-    "categorie": "Data & IA",
-    "date_publication": "2026-11-03",
-    "date_debut": null,
-    "first_seen": "2026-11-05T12:59:40Z",
-    "active": false,
-    "closed_at": "2026-11-06T12:47:28Z"
   },
   "lba:dae4c9d42fb6": {
     "id": "lba:dae4c9d42fb6",
