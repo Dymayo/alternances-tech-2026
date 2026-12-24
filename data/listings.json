@@ -521,6 +521,24 @@
     "closed_at": "2026-12-12T20:31:13Z",
     "active": false
   },
+  "lba:16609df1d7c2": {
+    "id": "lba:16609df1d7c2",
+    "source": "lba",
+    "entreprise": "Longchamp",
+    "intitule": "ALTERNANT TECHNICIEN INFORMATIQUE (H/F)",
+    "ville": "49500 Segré-en-Anjou Bleu",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 24,
+    "teletravail": "",
+    "url": "https://www.aplitrak.com/?adid=bWMuZGVjcmUuOTgyNTIuNjcwNkBsb25nY2hhbXB3ZC5hcGxpdHJhay5jb20",
+    "categorie": "Développement",
+    "date_publication": "2026-12-23",
+    "date_debut": null,
+    "first_seen": "2026-12-24T12:13:52Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:166786a716c5": {
     "id": "lba:166786a716c5",
     "source": "lba",
@@ -898,6 +916,24 @@
     "first_seen": "2026-11-17T14:12:49Z",
     "closed_at": "2026-12-03T04:44:49Z",
     "active": false
+  },
+  "lba:22347eacb0c0": {
+    "id": "lba:22347eacb0c0",
+    "source": "lba",
+    "entreprise": "FRAMATOME",
+    "intitule": "Alternance – DATA Business Analyst - Power BI &amp; Data Lake F/H",
+    "ville": "la Défense 92800 Puteaux",
+    "contrat": "indifferent",
+    "niveau": "",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://framatome-career.talent-soft.com/offre-de-emploi/emploi-alternance-data-business-analyst-power-bi-data-lake-f-h_28532.aspx",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-17",
+    "date_debut": null,
+    "first_seen": "2026-12-24T12:13:52Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:239ca5f85cfc": {
     "id": "lba:239ca5f85cfc",
@@ -1292,8 +1328,8 @@
     "date_publication": "2026-12-17",
     "date_debut": null,
     "first_seen": "2026-12-18T11:01:33Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-24T12:13:52Z",
+    "active": false
   },
   "lba:34e9b5c9c894": {
     "id": "lba:34e9b5c9c894",
@@ -1673,6 +1709,24 @@
     "closed_at": "2026-12-12T20:31:13Z",
     "active": false
   },
+  "lba:423dfb846612": {
+    "id": "lba:423dfb846612",
+    "source": "lba",
+    "entreprise": "EDF",
+    "intitule": "Alternance – DATA Business Analyst - Power BI &amp; Data Lake F/H",
+    "ville": "la Défense 92800 Puteaux",
+    "contrat": "indifferent",
+    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-28532?idOrigine=502",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-17",
+    "date_debut": "2027-03-01",
+    "first_seen": "2026-12-24T12:13:52Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:42d1e189ea03": {
     "id": "lba:42d1e189ea03",
     "source": "lba",
@@ -1832,8 +1886,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-12-23T12:03:58Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:48950c18d070": {
     "id": "lba:48950c18d070",
@@ -1852,6 +1906,24 @@
     "first_seen": "2026-11-11T12:31:45Z",
     "closed_at": "2026-11-18T13:44:10Z",
     "active": false
+  },
+  "lba:4a5407e5ad37": {
+    "id": "lba:4a5407e5ad37",
+    "source": "lba",
+    "entreprise": "EURONET SERVICES SAS",
+    "intitule": "Agent Service Client et Helpdesk",
+    "ville": "34 RUE HENRI BARBUSSE 92230 GENNEVILLIERS",
+    "contrat": "apprentissage",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6b2be3e3ec80293a23cd1169/agent-service-client-et-helpdesk",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-12-23",
+    "date_debut": "2026-12-23",
+    "first_seen": "2026-12-24T12:13:52Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:4a8e578f7a53": {
     "id": "lba:4a8e578f7a53",
@@ -1886,8 +1958,8 @@
     "date_publication": "2026-12-22",
     "date_debut": null,
     "first_seen": "2026-12-23T12:03:58Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:4b36c84a38aa": {
     "id": "lba:4b36c84a38aa",
@@ -2375,6 +2447,24 @@
     "closed_at": "2026-11-28T13:59:04Z",
     "active": false
   },
+  "lba:597ddbb3c525": {
+    "id": "lba:597ddbb3c525",
+    "source": "lba",
+    "entreprise": "GROUPAMA ANTILLES GUYANES",
+    "intitule": "Alternant Alternant Projets SI &amp; Outils Métiers H/F",
+    "ville": "97200 Fort-de-France",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "http://app.mytalentplug.com/redirection.aspx?ojid=j5OPA1S2O6qs8OmYaIzBSw==",
+    "categorie": "Réseaux, Cloud & Infra",
+    "date_publication": "2026-12-23",
+    "date_debut": null,
+    "first_seen": "2026-12-24T12:13:52Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:5ae9369f2a6f": {
     "id": "lba:5ae9369f2a6f",
     "source": "lba",
@@ -2624,8 +2714,8 @@
     "date_publication": "2026-11-25",
     "date_debut": null,
     "first_seen": "2026-12-07T16:45:57Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-24T12:13:52Z",
+    "active": false
   },
   "lba:6505426ce90d": {
     "id": "lba:6505426ce90d",
@@ -2768,8 +2858,8 @@
     "date_publication": "2026-12-22",
     "date_debut": null,
     "first_seen": "2026-12-23T12:03:58Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:6b024815b7d6": {
     "id": "lba:6b024815b7d6",
@@ -3326,8 +3416,8 @@
     "date_publication": "2026-12-22",
     "date_debut": "2027-07-30",
     "first_seen": "2026-12-23T12:03:58Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-24T12:13:52Z"
   },
   "lba:8543846e9640": {
     "id": "lba:8543846e9640",
@@ -3706,6 +3796,24 @@
     "first_seen": "2026-11-19T14:13:02Z",
     "closed_at": "2026-12-17T11:31:04Z",
     "active": false
+  },
+  "lba:9179a5f62666": {
+    "id": "lba:9179a5f62666",
+    "source": "lba",
+    "entreprise": "EDF",
+    "intitule": "Alternance BUT SD - Assistante/Assistant DATA F/H",
+    "ville": "38550 Saint-Maurice-l'Exil",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://www.edf.fr/edf-recrute/offre/detail/2026-190209?idOrigine=502",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-22",
+    "date_debut": "2027-08-23",
+    "first_seen": "2026-12-24T12:13:52Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:923121e2b86c": {
     "id": "lba:923121e2b86c",
@@ -4193,6 +4301,24 @@
     "closed_at": null,
     "active": true
   },
+  "lba:a34029bcfb9d": {
+    "id": "lba:a34029bcfb9d",
+    "source": "lba",
+    "entreprise": "NEW NET 3D",
+    "intitule": "Analyste développeur Sécurité (H/F)",
+    "ville": "59000 Lille",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 12,
+    "teletravail": "",
+    "url": "https://www.meteojob.com/jobs/58829987?utm_source=pole-emploi&utm_medium=aggregator-free",
+    "categorie": "Cybersécurité",
+    "date_publication": "2026-12-23",
+    "date_debut": null,
+    "first_seen": "2026-12-24T12:13:52Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:a4132f183be5": {
     "id": "lba:a4132f183be5",
     "source": "lba",
@@ -4514,8 +4640,8 @@
     "date_publication": "2026-11-22",
     "date_debut": null,
     "first_seen": "2026-11-24T15:38:30Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-24T12:13:52Z",
+    "active": false
   },
   "lba:b0b5f563205a": {
     "id": "lba:b0b5f563205a",
@@ -5216,8 +5342,8 @@
     "date_publication": "2026-12-17",
     "date_debut": "2027-03-01",
     "first_seen": "2026-12-18T11:01:33Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-24T12:13:52Z",
+    "active": false
   },
   "lba:d4ee7c20ff5e": {
     "id": "lba:d4ee7c20ff5e",
@@ -6098,8 +6224,8 @@
     "date_publication": "2026-12-22",
     "date_debut": "2027-02-01",
     "first_seen": "2026-12-23T12:03:58Z",
-    "active": true,
-    "closed_at": null
+    "active": false,
+    "closed_at": "2026-12-24T12:13:52Z"
   },
   "lba:f62aa6104193": {
     "id": "lba:f62aa6104193",
