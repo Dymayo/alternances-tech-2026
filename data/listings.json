@@ -68,8 +68,8 @@
     "date_publication": "2026-12-17",
     "date_debut": "2027-01-18",
     "first_seen": "2026-12-08T16:25:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:03ef8bbde052": {
     "id": "lba:03ef8bbde052",
@@ -536,8 +536,8 @@
     "date_publication": "2026-12-23",
     "date_debut": null,
     "first_seen": "2026-12-24T12:13:52Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:166786a716c5": {
     "id": "lba:166786a716c5",
@@ -932,8 +932,8 @@
     "date_publication": "2026-12-17",
     "date_debut": null,
     "first_seen": "2026-12-24T12:13:52Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:239ca5f85cfc": {
     "id": "lba:239ca5f85cfc",
@@ -1256,8 +1256,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-11-26T14:51:44Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:319eaefcc68f": {
     "id": "lba:319eaefcc68f",
@@ -1274,8 +1274,8 @@
     "date_publication": "2026-12-17",
     "date_debut": "2027-01-18",
     "first_seen": "2026-12-08T16:25:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:31bec661e245": {
     "id": "lba:31bec661e245",
@@ -1437,24 +1437,6 @@
     "date_debut": null,
     "first_seen": "2026-10-29T03:07:42Z",
     "closed_at": "2026-12-17T11:31:04Z",
-    "active": false
-  },
-  "lba:3acd79fdc3c5": {
-    "id": "lba:3acd79fdc3c5",
-    "source": "lba",
-    "entreprise": "EXPERIS FRANCE",
-    "intitule": "Technicien réseau datacenter CDI (H/F)",
-    "ville": "Route de Saint Joseph 44300 Nantes",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": 0,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/6ad632c71f0749091ffb2cf5/technicien-réseau-datacenter-cdi-h-f",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-19",
-    "date_debut": "2026-10-15",
-    "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": "2026-11-10T13:20:54Z",
     "active": false
   },
   "lba:3ad008a60725": {
@@ -1724,8 +1706,8 @@
     "date_publication": "2026-12-17",
     "date_debut": "2027-03-01",
     "first_seen": "2026-12-24T12:13:52Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:42d1e189ea03": {
     "id": "lba:42d1e189ea03",
@@ -1886,8 +1868,8 @@
     "date_publication": "2026-11-24",
     "date_debut": null,
     "first_seen": "2026-12-23T12:03:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:48950c18d070": {
     "id": "lba:48950c18d070",
@@ -1922,8 +1904,8 @@
     "date_publication": "2026-12-23",
     "date_debut": "2026-12-23",
     "first_seen": "2026-12-24T12:13:52Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:4a8e578f7a53": {
     "id": "lba:4a8e578f7a53",
@@ -2300,8 +2282,8 @@
     "date_publication": "2026-11-21",
     "date_debut": null,
     "first_seen": "2026-11-22T13:09:47Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:568426506523": {
     "id": "lba:568426506523",
@@ -2462,8 +2444,8 @@
     "date_publication": "2026-12-23",
     "date_debut": null,
     "first_seen": "2026-12-24T12:13:52Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:5ae9369f2a6f": {
     "id": "lba:5ae9369f2a6f",
@@ -2590,6 +2572,24 @@
     "first_seen": "2026-11-18T13:44:10Z",
     "closed_at": "2026-12-21T12:46:56Z",
     "active": false
+  },
+  "lba:61af470f98ac": {
+    "id": "lba:61af470f98ac",
+    "source": "lba",
+    "entreprise": "EDF",
+    "intitule": "Alternance - Assistant Chef de Projet F/H",
+    "ville": "85000 La Roche-sur-Yon",
+    "contrat": "indifferent",
+    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
+    "duree_mois": null,
+    "teletravail": "",
+    "url": "https://www.edf.fr/edf-recrute/offre/detail/FRA-REC-2026-28389?idOrigine=502",
+    "categorie": "Produit, Support & Gestion de projet",
+    "date_publication": "2026-11-21",
+    "date_debut": "2027-01-04",
+    "first_seen": "2026-12-26T11:31:09Z",
+    "active": true,
+    "closed_at": null
   },
   "lba:6244a4ed7094": {
     "id": "lba:6244a4ed7094",
@@ -2783,7 +2783,7 @@
     "teletravail": "",
     "url": "https://www.meteojob.com/jobs/57543109?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
     "categorie": "Data & IA",
-    "date_publication": "2026-12-12",
+    "date_publication": "2026-12-25",
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": null,
@@ -2967,24 +2967,6 @@
     "date_debut": null,
     "first_seen": "2026-11-06T12:47:28Z",
     "closed_at": "2026-12-05T14:06:25Z",
-    "active": false
-  },
-  "lba:6eb9d415ae45": {
-    "id": "lba:6eb9d415ae45",
-    "source": "lba",
-    "entreprise": "CARREFOUR HYPERMARCHES",
-    "intitule": "Stagiaire Data Analyst (F/H)",
-    "ville": "91300 Massy",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": 0,
-    "teletravail": "",
-    "url": "https://www.aplitrak.com/?adid=Q2FuZGljZS5QYW5ldC40MTE3OS4xMzY4MEBjYXJyZWZvdXIuYXBsaXRyYWsuY29t",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-12",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-10T13:20:54Z",
     "active": false
   },
   "lba:6f79d06fb776": {
@@ -3524,8 +3506,8 @@
     "date_publication": "2026-12-17",
     "date_debut": null,
     "first_seen": "2026-12-19T10:32:29Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:87cd7492b46d": {
     "id": "lba:87cd7492b46d",
@@ -3812,8 +3794,8 @@
     "date_publication": "2026-12-22",
     "date_debut": "2027-08-23",
     "first_seen": "2026-12-24T12:13:52Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:923121e2b86c": {
     "id": "lba:923121e2b86c",
@@ -3866,8 +3848,8 @@
     "date_publication": "2026-12-12",
     "date_debut": null,
     "first_seen": "2026-12-13T19:47:44Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:935618798485": {
     "id": "lba:935618798485",
@@ -4316,8 +4298,8 @@
     "date_publication": "2026-12-23",
     "date_debut": null,
     "first_seen": "2026-12-24T12:13:52Z",
-    "active": true,
-    "closed_at": null
+    "closed_at": null,
+    "active": true
   },
   "lba:a4132f183be5": {
     "id": "lba:a4132f183be5",
@@ -4334,8 +4316,8 @@
     "date_publication": "2026-12-07",
     "date_debut": null,
     "first_seen": "2026-12-09T18:45:13Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:a504fe8e3a0a": {
     "id": "lba:a504fe8e3a0a",
@@ -4820,8 +4802,8 @@
     "date_publication": "2026-11-16",
     "date_debut": "2026-11-23",
     "first_seen": "2026-11-17T14:12:49Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:becf5e587661": {
     "id": "lba:becf5e587661",
@@ -4928,8 +4910,8 @@
     "date_publication": "2026-11-27",
     "date_debut": null,
     "first_seen": "2026-12-01T23:37:37Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:c2e8fec13dce": {
     "id": "lba:c2e8fec13dce",
@@ -5144,8 +5126,8 @@
     "date_publication": "2026-11-21",
     "date_debut": "2027-01-04",
     "first_seen": "2026-11-22T13:09:47Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:cad8fd8da436": {
     "id": "lba:cad8fd8da436",
@@ -5702,8 +5684,8 @@
     "date_publication": "2026-11-23",
     "date_debut": null,
     "first_seen": "2026-11-25T15:23:03Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-26T11:31:09Z",
+    "active": false
   },
   "lba:e26c2d8e866b": {
     "id": "lba:e26c2d8e866b",
@@ -5758,24 +5740,6 @@
     "first_seen": "2026-12-08T16:25:58Z",
     "active": false,
     "closed_at": "2026-12-09T18:45:13Z"
-  },
-  "lba:e553af868b22": {
-    "id": "lba:e553af868b22",
-    "source": "lba",
-    "entreprise": "STEAMONE",
-    "intitule": "Project Management Officer - PMO",
-    "ville": "10 AVENUE GEORGE V 75008 PARIS",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae891d5ba886af2416d5ed7/project-management-officer-pmo",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-11-02",
-    "date_debut": "2026-11-02",
-    "first_seen": "2026-11-03T12:41:33Z",
-    "closed_at": "2026-11-10T13:20:54Z",
-    "active": false
   },
   "lba:e556dbb0d067": {
     "id": "lba:e556dbb0d067",
@@ -6135,24 +6099,6 @@
     "date_debut": null,
     "first_seen": "2026-11-02T13:16:06Z",
     "closed_at": "2026-12-16T00:59:03Z",
-    "active": false
-  },
-  "lba:f0d67dbd16e6": {
-    "id": "lba:f0d67dbd16e6",
-    "source": "lba",
-    "entreprise": "EUROELEC-SMART ENERGY",
-    "intitule": "Alternance Chargé de projet IA & SI H/F",
-    "ville": "36 RUE DES BERNARDINS 75005 PARIS",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6aed96982fe99c696bfe9c45/alternance-chargé-de-projet-ia-si-h-f",
-    "categorie": "Data & IA",
-    "date_publication": "2026-11-06",
-    "date_debut": "2026-11-06",
-    "first_seen": "2026-11-07T11:35:56Z",
-    "closed_at": "2026-11-10T13:20:54Z",
     "active": false
   },
   "lba:f248d89e8efd": {
