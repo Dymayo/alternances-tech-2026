@@ -122,8 +122,8 @@
     "date_publication": "2026-10-28",
     "date_debut": "2026-10-28",
     "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-30T18:41:38Z",
+    "active": false
   },
   "lba:056bd47d8823": {
     "id": "lba:056bd47d8823",
@@ -755,24 +755,6 @@
     "closed_at": "2026-11-21T13:18:11Z",
     "active": false
   },
-  "lba:1d6e2a7bc976": {
-    "id": "lba:1d6e2a7bc976",
-    "source": "lba",
-    "entreprise": "JP ENERGIE ENVIRONNEMENT",
-    "intitule": "Administrateur.rice Systèmes et Réseaux H/F",
-    "ville": "14280 Saint-Contest",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/informatique-internet-et-telecommunication/saint-contest/administrateur-rice-systèmes-et-réseaux-h-f-127170461",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-07",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:1e4b39589166": {
     "id": "lba:1e4b39589166",
     "source": "lba",
@@ -1187,24 +1169,6 @@
     "closed_at": "2026-12-10T20:41:18Z",
     "active": false
   },
-  "lba:2f155f0288a0": {
-    "id": "lba:2f155f0288a0",
-    "source": "lba",
-    "entreprise": "Commissariat au Numérique de Défense",
-    "intitule": "INGENIEUR DE LA CONNAISSANCE ET PILOTAGE PROJETS DONNEES",
-    "ville": "75015 Paris 15e Arrondissement",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/ingenieur-de-la-connaissance-et-pilotage-projets-donnees",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-15",
-    "date_debut": "2027-04-14",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:315ea8d0743f": {
     "id": "lba:315ea8d0743f",
     "source": "lba",
@@ -1239,24 +1203,6 @@
     "date_debut": "2027-01-18",
     "first_seen": "2026-12-08T16:25:58Z",
     "closed_at": "2026-12-26T11:31:09Z",
-    "active": false
-  },
-  "lba:31bec661e245": {
-    "id": "lba:31bec661e245",
-    "source": "lba",
-    "entreprise": "Direction du renseignement militaire",
-    "intitule": "Apprenti(e) – Analyste thématique – zone ASIE",
-    "ville": "75015 Paris 15e Arrondissement",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-analyste-thematique-zone-asie-0",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-21",
-    "date_debut": "2027-09-14",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:31e758d18e6e": {
@@ -1311,24 +1257,6 @@
     "date_debut": null,
     "first_seen": "2026-11-10T13:20:54Z",
     "closed_at": "2026-12-07T16:45:57Z",
-    "active": false
-  },
-  "lba:3660e539d4bc": {
-    "id": "lba:3660e539d4bc",
-    "source": "lba",
-    "entreprise": "PRYSMIAN CABLES ET SYSTEMES FRANCE",
-    "intitule": "Apprenti Automaticien H/F",
-    "ville": "62138 Billy-Berclau",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=pJ64NJ&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F81422672.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D81422672",
-    "categorie": "Embarqué & Électronique",
-    "date_publication": "2026-10-17",
-    "date_debut": null,
-    "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:385e90ba4260": {
@@ -1437,24 +1365,6 @@
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-12-03T04:44:49Z",
-    "active": false
-  },
-  "lba:3c7034c35e3c": {
-    "id": "lba:3c7034c35e3c",
-    "source": "lba",
-    "entreprise": "NATRAN",
-    "intitule": "2 Gestionnaires de données techniques F/H",
-    "ville": "69002 Lyon 2e Arrondissement",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/informatique-internet-et-telecommunication/lyon/2-gestionnaires-de-données-techniques-f-h-930536782",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-14",
-    "date_debut": null,
-    "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": "2026-11-14T11:59:19Z",
     "active": false
   },
   "lba:3ca99e95e415": {
@@ -1637,24 +1547,6 @@
     "closed_at": null,
     "active": true
   },
-  "lba:42d1e189ea03": {
-    "id": "lba:42d1e189ea03",
-    "source": "lba",
-    "entreprise": "Graal",
-    "intitule": "Alternant Consultant Paramétrage H/F",
-    "ville": "92800 Puteaux",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=pJ8B5x&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F77846609.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D77846609",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-11",
-    "date_debut": null,
-    "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:434f968001f6": {
     "id": "lba:434f968001f6",
     "source": "lba",
@@ -1707,24 +1599,6 @@
     "date_debut": "2026-12-01",
     "first_seen": "2026-11-25T15:23:03Z",
     "closed_at": "2026-12-23T12:03:58Z",
-    "active": false
-  },
-  "lba:45854bf39103": {
-    "id": "lba:45854bf39103",
-    "source": "lba",
-    "entreprise": "Direction du renseignement militaire",
-    "intitule": "Apprenti(e) – Analyste thématique – Zone RUSSIE",
-    "ville": "75015 Paris 15e Arrondissement",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-analyste-thematique-zone-russie-2",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-27",
-    "date_debut": "2027-09-14",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:471bcdb0fbf3": {
@@ -1850,8 +1724,8 @@
     "date_publication": "2026-12-22",
     "date_debut": null,
     "first_seen": "2026-12-23T12:03:58Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-30T18:41:38Z",
+    "active": false
   },
   "lba:4b36c84a38aa": {
     "id": "lba:4b36c84a38aa",
@@ -1943,24 +1817,6 @@
     "closed_at": "2026-11-17T14:12:49Z",
     "active": false
   },
-  "lba:4f354790bb1b": {
-    "id": "lba:4f354790bb1b",
-    "source": "lba",
-    "entreprise": "SIA HABITAT",
-    "intitule": "Data Manager H/F",
-    "ville": "Rue Jean-Jacques Rousseau (Hellemmes-Lille) 59800 Lille",
-    "contrat": "indifferent",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 24,
-    "teletravail": "hybride",
-    "url": "https://r.holeest.com/redirect?jd_token=Dy0Ia3&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85201176.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85201176",
-    "categorie": "Data & IA",
-    "date_publication": "2026-11-05",
-    "date_debut": null,
-    "first_seen": "2026-11-06T12:47:28Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:502a055df5a2": {
     "id": "lba:502a055df5a2",
     "source": "lba",
@@ -1977,42 +1833,6 @@
     "date_debut": null,
     "first_seen": "2026-11-03T12:41:33Z",
     "closed_at": "2026-11-27T14:50:10Z",
-    "active": false
-  },
-  "lba:5050946b7489": {
-    "id": "lba:5050946b7489",
-    "source": "lba",
-    "entreprise": "Sterimed",
-    "intitule": "ALTERNANT ASSISTANT CHEF DE PROJET CRM - H/F",
-    "ville": "92100 Boulogne-Billancourt",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://sterimed.softy.pro/offre/215608?idt=5&h=2156080",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-07",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
-  "lba:505d1d5abe7a": {
-    "id": "lba:505d1d5abe7a",
-    "source": "lba",
-    "entreprise": "EXPERIS FRANCE",
-    "intitule": "Technicien Support de Proximité en Alternance H/F",
-    "ville": "50100 Cherbourg-en-Cotentin",
-    "contrat": "indifferent",
-    "niveau": "CAP, BEP (Infrabac)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=uBETXC&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84212213.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84212213",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-08",
-    "date_debut": null,
-    "first_seen": "2026-10-10T11:02:02Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:5084d93b9693": {
@@ -2303,24 +2123,6 @@
     "closed_at": "2026-12-16T15:52:18Z",
     "active": false
   },
-  "lba:58f456306224": {
-    "id": "lba:58f456306224",
-    "source": "lba",
-    "entreprise": "SOLOCAL GROUP",
-    "intitule": "Alternance Développeur Full Stack &amp; IA H/F",
-    "ville": "33185 Le Haillan",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 11,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=v8sPAd&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F84259790.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D84259790",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-09",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:59001f5f89fa": {
     "id": "lba:59001f5f89fa",
     "source": "lba",
@@ -2411,24 +2213,6 @@
     "closed_at": "2026-12-11T21:49:45Z",
     "active": false
   },
-  "lba:5db104288017": {
-    "id": "lba:5db104288017",
-    "source": "lba",
-    "entreprise": "LAB EVENT",
-    "intitule": "Product Owner / QA - Logiciel SaaS / ALTERNANCE (H/F)",
-    "ville": "92300 Levallois-Perret",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/215XFWB",
-    "categorie": "Développement",
-    "date_publication": "2026-11-02",
-    "date_debut": null,
-    "first_seen": "2026-11-03T12:41:33Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:5e1f404b3828": {
     "id": "lba:5e1f404b3828",
     "source": "lba",
@@ -2517,24 +2301,6 @@
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-12-17T11:31:04Z",
-    "active": false
-  },
-  "lba:62acf5fa570f": {
-    "id": "lba:62acf5fa570f",
-    "source": "lba",
-    "entreprise": "Ville de Vincennes",
-    "intitule": "Ingénieur Informaticien intégrateur lowcode - alternance F/H",
-    "ville": "94300 Vincennes",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 25,
-    "teletravail": "",
-    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179574107W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
-    "categorie": "Développement",
-    "date_publication": "2026-10-12",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:62ecda7e0634": {
@@ -2897,24 +2663,6 @@
     "closed_at": "2026-11-17T14:12:49Z",
     "active": false
   },
-  "lba:6fe324f56dd0": {
-    "id": "lba:6fe324f56dd0",
-    "source": "lba",
-    "entreprise": "SERMA TECHNOLOGIES",
-    "intitule": "Alternant Genai Engineer Automatisation Logicielle - 112026 H/F",
-    "ville": "33600 Pessac",
-    "contrat": "indifferent",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 24,
-    "teletravail": "hybride",
-    "url": "https://r.holeest.com/redirect?jd_token=ExSxeF&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85367767.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Bindustrie%252Cagroalimentaire%26utm_content%3Dfluxbonnealternance%26utm_term%3D85367767",
-    "categorie": "Développement",
-    "date_publication": "2026-11-10",
-    "date_debut": null,
-    "first_seen": "2026-11-11T12:31:45Z",
-    "active": false,
-    "closed_at": "2026-11-12T13:37:11Z"
-  },
   "lba:70b832475bc5": {
     "id": "lba:70b832475bc5",
     "source": "lba",
@@ -3183,24 +2931,6 @@
     "date_debut": null,
     "first_seen": "2026-11-11T12:31:45Z",
     "closed_at": "2026-12-18T11:01:33Z",
-    "active": false
-  },
-  "lba:7fc0bde74703": {
-    "id": "lba:7fc0bde74703",
-    "source": "lba",
-    "entreprise": "Direction du renseignement militaire",
-    "intitule": "Analyste industrie de défense",
-    "ville": "60100 Creil",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/analyste-industrie-de-defense-0",
-    "categorie": "Autre",
-    "date_publication": "2026-10-26",
-    "date_debut": "2027-09-14",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:80446c5091c9": {
@@ -3491,24 +3221,6 @@
     "closed_at": "2026-11-16T13:27:12Z",
     "active": false
   },
-  "lba:8b2484240e01": {
-    "id": "lba:8b2484240e01",
-    "source": "lba",
-    "entreprise": "CAPGEMINI TECHNOLOGY SERVICES",
-    "intitule": "Développeuse / Développeur logiciel - Alternance",
-    "ville": "69007 Lyon 7e Arrondissement",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/informatique-internet-et-telecommunication/lyon/développeuse-développeur-logiciel-alternance-936255857",
-    "categorie": "Développement",
-    "date_publication": "2026-10-14",
-    "date_debut": null,
-    "first_seen": "2026-10-15T09:41:19Z",
-    "closed_at": "2026-11-14T11:59:19Z",
-    "active": false
-  },
   "lba:8c0e51563593": {
     "id": "lba:8c0e51563593",
     "source": "lba",
@@ -3597,24 +3309,6 @@
     "date_debut": "1970-01-01",
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-29T14:00:54Z",
-    "active": false
-  },
-  "lba:8f19797bd7b2": {
-    "id": "lba:8f19797bd7b2",
-    "source": "lba",
-    "entreprise": "INSTITUT FRANCAIS",
-    "intitule": "Alternance/Apprentissage - Technicien informatique F/H",
-    "ville": "75011 Paris 11e Arrondissement",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "hybride",
-    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179566813W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
-    "categorie": "Développement",
-    "date_publication": "2026-10-13",
-    "date_debut": null,
-    "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": "2026-11-14T11:59:19Z",
     "active": false
   },
   "lba:8fddfe0d2859": {
@@ -3779,24 +3473,6 @@
     "closed_at": "2026-12-17T11:31:04Z",
     "active": false
   },
-  "lba:95bfd02cd70d": {
-    "id": "lba:95bfd02cd70d",
-    "source": "lba",
-    "entreprise": "MI Secrétariat général",
-    "intitule": "Apprenti.e développeur.se au centre de cyberdéfense du ministère de l'intérieur",
-    "ville": "31000 Toulouse",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-developpeurse-au-centre-de-cyberdefense-du-ministere-de-linterieur",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-11-05",
-    "date_debut": "2027-01-14",
-    "first_seen": "2026-11-06T12:47:28Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:968ca4b4e5d1": {
     "id": "lba:968ca4b4e5d1",
     "source": "lba",
@@ -3905,24 +3581,6 @@
     "closed_at": "2026-12-19T10:32:29Z",
     "active": false
   },
-  "lba:9990eba34825": {
-    "id": "lba:9990eba34825",
-    "source": "lba",
-    "entreprise": "INNOVORDER",
-    "intitule": "Chef de projet déploiement junior (H/F) - Alternance",
-    "ville": "75010 Paris 10e Arrondissement",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/informatique-internet-et-telecommunication/paris/chef-de-projet-déploiement-junior-h-f-alternance-750128743",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-05",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:999c11f6d9f2": {
     "id": "lba:999c11f6d9f2",
     "source": "lba",
@@ -3995,24 +3653,6 @@
     "closed_at": "2026-12-16T15:52:18Z",
     "active": false
   },
-  "lba:9d3c55f51a71": {
-    "id": "lba:9d3c55f51a71",
-    "source": "lba",
-    "entreprise": "RSM France",
-    "intitule": "RSM France - Technicien / Technicienne support informatique (H/F)",
-    "ville": "34470 Pérols",
-    "contrat": "professionnalisation",
-    "niveau": "",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://recrutement.rsmfrance.fr/fr/annonce/4675809-apprentie-technicien-support-n1-hf-perols?s_o=France+Travail&s_b=DigitalRecruiters",
-    "categorie": "Développement",
-    "date_publication": "2026-11-03",
-    "date_debut": null,
-    "first_seen": "2026-11-04T12:51:34Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:9e7f45da17ef": {
     "id": "lba:9e7f45da17ef",
     "source": "lba",
@@ -4025,29 +3665,11 @@
     "teletravail": "",
     "url": "https://www.meteojob.com/jobs/57218907?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
     "categorie": "Développement",
-    "date_publication": "2026-12-21",
+    "date_publication": "2026-12-26",
     "date_debut": null,
     "first_seen": "2026-10-02T10:57:45Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:9f4e2dc9970f": {
-    "id": "lba:9f4e2dc9970f",
-    "source": "lba",
-    "entreprise": "JP ENERGIE ENVIRONNEMENT",
-    "intitule": "Administrateur.rice Systèmes et Réseaux H/F",
-    "ville": "34000 Montpellier",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/informatique-internet-et-telecommunication/montpellier/administrateur-rice-systèmes-et-réseaux-h-f-804675230",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-10-07",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
   },
   "lba:9f6ff5e7c75d": {
     "id": "lba:9f6ff5e7c75d",
@@ -4065,24 +3687,6 @@
     "date_debut": null,
     "first_seen": "2026-11-21T13:18:11Z",
     "closed_at": "2026-11-25T15:23:03Z",
-    "active": false
-  },
-  "lba:a0a08391c21d": {
-    "id": "lba:a0a08391c21d",
-    "source": "lba",
-    "entreprise": "7e Chefferie du service de santé",
-    "intitule": "CONCEPTEUR LOGICIEL(S)",
-    "ville": "25000 Besançon",
-    "contrat": "apprentissage",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 8,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/concepteur-logiciels",
-    "categorie": "Développement",
-    "date_publication": "2026-10-19",
-    "date_debut": "2026-12-14",
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-12T13:37:11Z",
     "active": false
   },
   "lba:a14a3c965035": {
@@ -4136,8 +3740,8 @@
     "date_publication": "2026-11-28",
     "date_debut": null,
     "first_seen": "2026-10-15T09:41:19Z",
-    "closed_at": null,
-    "active": true
+    "closed_at": "2026-12-30T18:41:38Z",
+    "active": false
   },
   "lba:a34029bcfb9d": {
     "id": "lba:a34029bcfb9d",
@@ -4227,24 +3831,6 @@
     "date_debut": "2026-12-03",
     "first_seen": "2026-12-04T05:48:45Z",
     "closed_at": "2026-12-18T11:01:33Z",
-    "active": false
-  },
-  "lba:a60a1236c9d6": {
-    "id": "lba:a60a1236c9d6",
-    "source": "lba",
-    "entreprise": "FONDATION DES MONASTERES",
-    "intitule": "Alternant(e) chargé de projet digital et de communication - refonte du site internet (H/F)",
-    "ville": "75001 Paris",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://jobs.makesense.org/fr/jobs/fondation-des-monasteres-alternante-chargee-de-projet-digital-et-de-communication-refonte-du-site-internet-bb2Mn0eSUg8qeyc7QF0l?source=france_travail",
-    "categorie": "Développement",
-    "date_publication": "2026-11-03",
-    "date_debut": null,
-    "first_seen": "2026-10-31T10:47:50Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:a75721ff6cfe": {
@@ -4553,24 +4139,6 @@
     "active": false,
     "closed_at": "2026-12-18T11:01:33Z"
   },
-  "lba:b22b33f1ae87": {
-    "id": "lba:b22b33f1ae87",
-    "source": "lba",
-    "entreprise": "SOPRA STERIA GROUP",
-    "intitule": "Alternance - Ingénieur(e) Système &amp; Réseau - Infrastructure - Rennes (H/F)",
-    "ville": "35000 Rennes",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.talents-handicap.com/165-sopra-steria/349075-alternance-ingenieur-e-systeme-reseau-infrastructure-rennes-5?src=FranceTravail",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-11-07",
-    "date_debut": null,
-    "first_seen": "2026-11-10T13:20:54Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:b318ef1a4c23": {
     "id": "lba:b318ef1a4c23",
     "source": "lba",
@@ -4605,24 +4173,6 @@
     "date_debut": null,
     "first_seen": "2026-11-18T13:44:10Z",
     "closed_at": "2026-12-17T11:31:04Z",
-    "active": false
-  },
-  "lba:b6d4a70eedf5": {
-    "id": "lba:b6d4a70eedf5",
-    "source": "lba",
-    "entreprise": "ALLIANZ PARTNERS SAS",
-    "intitule": "Alternance - Portfolio &amp; Data Analyst H/F",
-    "ville": "93400 Saint-Ouen-sur-Seine",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=DyNh8c&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85204355.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D85204355",
-    "categorie": "Data & IA",
-    "date_publication": "2026-11-05",
-    "date_debut": null,
-    "first_seen": "2026-11-06T12:47:28Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:b725117dc252": {
@@ -4661,6 +4211,24 @@
     "closed_at": "2026-12-26T11:31:09Z",
     "active": false
   },
+  "lba:bc5eb8728738": {
+    "id": "lba:bc5eb8728738",
+    "source": "lba",
+    "entreprise": "CREDIT MUTUEL ARKEA",
+    "intitule": "STAGE - Assistant data manager H/F",
+    "ville": "29480 Le Relecq-Kerhuon",
+    "contrat": "apprentissage",
+    "niveau": "",
+    "duree_mois": 6,
+    "teletravail": "",
+    "url": "https://api.mytalentplug.com/job/v1/joboffer/redirect?id=3b8b9837-b90d-4c24-8580-a1112ed5ca6a",
+    "categorie": "Data & IA",
+    "date_publication": "2026-12-29",
+    "date_debut": "2026-12-29",
+    "first_seen": "2026-12-30T18:41:38Z",
+    "active": true,
+    "closed_at": null
+  },
   "lba:becf5e587661": {
     "id": "lba:becf5e587661",
     "source": "lba",
@@ -4677,42 +4245,6 @@
     "date_debut": "2026-12-02",
     "first_seen": "2026-12-03T04:44:49Z",
     "closed_at": "2026-12-16T00:59:03Z",
-    "active": false
-  },
-  "lba:beedc8d36d79": {
-    "id": "lba:beedc8d36d79",
-    "source": "lba",
-    "entreprise": "ESPACE MAINTENANCE INFORMATIQUE",
-    "intitule": "Technicien / Technicienne support de proximité en informatique (H/F)",
-    "ville": "49230 Sèvremoine",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/214CTSP",
-    "categorie": "Développement",
-    "date_publication": "2026-09-19",
-    "date_debut": null,
-    "first_seen": "2026-11-03T12:41:33Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
-  "lba:bfc8b5c3b900": {
-    "id": "lba:bfc8b5c3b900",
-    "source": "lba",
-    "entreprise": "BLACK STAR NEXT",
-    "intitule": "ALTERNANCE - INGÉNIEUR(E) AMÉLIORATION CONTINUE, DATA &amp; IA (H/F)",
-    "ville": "62400 Béthune",
-    "contrat": "apprentissage",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/215MRWH",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-21",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:c0e092518b59": {
@@ -5039,24 +4571,6 @@
     "active": false,
     "closed_at": "2026-11-19T14:13:02Z"
   },
-  "lba:d00a4e556530": {
-    "id": "lba:d00a4e556530",
-    "source": "lba",
-    "entreprise": "HENIX",
-    "intitule": "Coordinateur / Coordinatrice projet en Maîtrise d'Ouvrage (MOA) (H/F)",
-    "ville": "92120 Montrouge",
-    "contrat": "professionnalisation",
-    "niveau": "Bac, Bac Pro, BP (Bac)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/215QYWC",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-26",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:d13f14690596": {
     "id": "lba:d13f14690596",
     "source": "lba",
@@ -5201,24 +4715,6 @@
     "closed_at": "2026-11-19T14:13:02Z",
     "active": false
   },
-  "lba:d54d2c5468b8": {
-    "id": "lba:d54d2c5468b8",
-    "source": "lba",
-    "entreprise": "CRITICAL BUILDING",
-    "intitule": "Ingénieur(e) CFO ou CVC AMO/MOE - Chargé(e) de projets Bâtiment Datacenter - Stage ou Alternance (N1)",
-    "ville": "69570 Dardilly",
-    "contrat": "indifferent",
-    "niveau": "",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://rhalternance.com/jobs/batiment-et-travaux-publics-btp/dardilly/ingénieur-e-cfo-ou-cvc-amo-moe-chargé-e-de-projets-bâtiment-datacenter-stage-ou-alternance-n1-161203123",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-08",
-    "date_debut": null,
-    "first_seen": "2026-10-29T03:07:42Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:d7752698d339": {
     "id": "lba:d7752698d339",
     "source": "lba",
@@ -5253,24 +4749,6 @@
     "date_debut": "2027-01-04",
     "first_seen": "2026-11-18T13:44:10Z",
     "closed_at": "2026-11-20T13:54:34Z",
-    "active": false
-  },
-  "lba:d966ed894510": {
-    "id": "lba:d966ed894510",
-    "source": "lba",
-    "entreprise": "Direction du renseignement militaire",
-    "intitule": "Apprenti(e) – Sécurité des Systèmes d'Information",
-    "ville": "60100 Creil",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-securite-des-systemes-dinformation-1",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-10-29",
-    "date_debut": "2027-09-14",
-    "first_seen": "2026-10-30T11:14:56Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:dae4c9d42fb6": {
@@ -5723,24 +5201,6 @@
     "closed_at": "2026-11-18T13:44:10Z",
     "active": false
   },
-  "lba:eb9afe25b232": {
-    "id": "lba:eb9afe25b232",
-    "source": "lba",
-    "entreprise": "COMPAGNIE DE SAINT-GOBAIN",
-    "intitule": "Alternance - Product Owner Digital H/F (H/F)",
-    "ville": "92400 Courbevoie",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://joinus.saint-gobain.com/description?nPostingTargetId=326172&id=Q2FFK026203F3VBQBLO7V8M1O&LG=FR&languageSelect=FR&cType=JobBoard&sType=FranceTravail",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-12",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-13T12:55:51Z",
-    "active": false
-  },
   "lba:ebd45dd5b5b7": {
     "id": "lba:ebd45dd5b5b7",
     "source": "lba",
@@ -5883,24 +5343,6 @@
     "date_debut": null,
     "first_seen": "2026-11-02T13:16:06Z",
     "closed_at": "2026-12-16T00:59:03Z",
-    "active": false
-  },
-  "lba:f248d89e8efd": {
-    "id": "lba:f248d89e8efd",
-    "source": "lba",
-    "entreprise": "PONGERS",
-    "intitule": "Architecte big data",
-    "ville": "61 RUE DE LYON 75012 PARIS",
-    "contrat": "apprentissage",
-    "niveau": "Licence, BUT, Licence Pro (Bac+3)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af4a6ee7e03d84ce3afbb19/architecte-big-data",
-    "categorie": "Data & IA",
-    "date_publication": "2026-11-11",
-    "date_debut": "2027-01-11",
-    "first_seen": "2026-11-12T13:37:11Z",
-    "closed_at": "2026-11-15T12:34:53Z",
     "active": false
   },
   "lba:f33d03aaf244": {
@@ -6081,24 +5523,6 @@
     "date_debut": null,
     "first_seen": "2026-10-29T02:41:04Z",
     "closed_at": "2026-11-24T15:38:30Z",
-    "active": false
-  },
-  "lba:fcca1a56e5f3": {
-    "id": "lba:fcca1a56e5f3",
-    "source": "lba",
-    "entreprise": "CELAD",
-    "intitule": "Alternant Support IT - Dsi Celad - Balma H/F",
-    "ville": "31130 Balma",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": 12,
-    "teletravail": "hybride",
-    "url": "https://r.holeest.com/redirect?jd_token=Dvz3rf&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85185668.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D85185668",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-11-05",
-    "date_debut": null,
-    "first_seen": "2026-11-06T12:47:28Z",
-    "closed_at": "2026-11-13T12:55:51Z",
     "active": false
   },
   "lba:fdd6ff250e17": {
