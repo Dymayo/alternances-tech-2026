@@ -3095,24 +3095,6 @@
     "active": false,
     "closed_at": "2026-12-04T05:48:45Z"
   },
-  "lba:8703545ffeba": {
-    "id": "lba:8703545ffeba",
-    "source": "lba",
-    "entreprise": "PARITEL OPERATEUR",
-    "intitule": "Ingénieur Voip - en Alternance H/F",
-    "ville": "Courbevoie 92270",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=y6Lgg9&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F82924691.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Binformatique%26utm_content%3Dfluxbonnealternance%26utm_term%3D82924691",
-    "categorie": "Réseaux, Cloud & Infra",
-    "date_publication": "2026-11-01",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-16T13:27:12Z",
-    "active": false
-  },
   "lba:87c74d8c82d7": {
     "id": "lba:87c74d8c82d7",
     "source": "lba",
@@ -3202,24 +3184,6 @@
     "first_seen": "2026-11-24T15:38:30Z",
     "closed_at": null,
     "active": true
-  },
-  "lba:8b1bf0b64e23": {
-    "id": "lba:8b1bf0b64e23",
-    "source": "lba",
-    "entreprise": "ELIOR PARTICIPATIONS",
-    "intitule": "Chargé Power Bi - Alternance H/F",
-    "ville": "94000 Créteil",
-    "contrat": "indifferent",
-    "niveau": "BTS, DEUST (Bac+2)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=pJbImT&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F81727569.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2B%7Bseo_domain%7D%26utm_content%3Dfluxbonnealternance%26utm_term%3D81727569",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-26",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-16T13:27:12Z",
-    "active": false
   },
   "lba:8c0e51563593": {
     "id": "lba:8c0e51563593",
@@ -3525,24 +3489,6 @@
     "date_debut": null,
     "first_seen": "2026-11-21T13:18:11Z",
     "closed_at": "2026-12-10T20:41:18Z",
-    "active": false
-  },
-  "lba:9780ea11ee4c": {
-    "id": "lba:9780ea11ee4c",
-    "source": "lba",
-    "entreprise": "GOLDFINGER",
-    "intitule": "Chargé(e) de communication",
-    "ville": "4 RUE FERRERE 33000 BORDEAUX",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6af1a85e2fe99c696b0000ca/chargé-e-de-communication",
-    "categorie": "Data & IA",
-    "date_publication": "2026-11-09",
-    "date_debut": "2026-11-09",
-    "first_seen": "2026-11-10T13:20:54Z",
-    "closed_at": "2026-11-16T13:27:12Z",
     "active": false
   },
   "lba:978bdac59f90": {
