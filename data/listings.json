@@ -791,24 +791,6 @@
     "closed_at": "2026-12-27T11:39:38Z",
     "active": false
   },
-  "lba:203cf41d8c12": {
-    "id": "lba:203cf41d8c12",
-    "source": "lba",
-    "entreprise": "Capgemini",
-    "intitule": "Ingénieur Simulation / Modélisation - Alternance F/H",
-    "ville": "31000 Toulouse",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 6,
-    "teletravail": "",
-    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179616188W?xtor=#at_medium=affiliate&at_campaign=Export_offres_la_bonne_alternance&at_type=partenaire_export",
-    "categorie": "Data & IA",
-    "date_publication": "2026-10-20",
-    "date_debut": null,
-    "first_seen": "2026-11-14T11:59:19Z",
-    "closed_at": "2026-11-17T14:12:49Z",
-    "active": false
-  },
   "lba:2068126791ab": {
     "id": "lba:2068126791ab",
     "source": "lba",
@@ -1005,24 +987,6 @@
     "date_debut": null,
     "first_seen": "2026-12-05T14:06:25Z",
     "closed_at": "2026-12-17T11:31:04Z",
-    "active": false
-  },
-  "lba:2a9bd9f5bf12": {
-    "id": "lba:2a9bd9f5bf12",
-    "source": "lba",
-    "entreprise": "DEVOTEAM",
-    "intitule": "Alternance - Chef de Projet Junior - Pmo H/F",
-    "ville": "92300 Levallois-Perret",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://r.holeest.com/redirect?jd_token=EY7gpw&o=1&from=https%3A%2F%2Fwww.hellowork.com%2Ffr-fr%2Femplois%2F85424776.html%3Futm_source%3Dbonnealternance%26utm_medium%3Dmetamoteurs-free%26utm_campaign%3Dalternance%2B-%2Brecherche%26utm_content%3Dfluxbonnealternance%26utm_term%3D85424776",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-11-12",
-    "date_debut": null,
-    "first_seen": "2026-11-13T12:55:51Z",
-    "closed_at": "2026-11-17T14:12:49Z",
     "active": false
   },
   "lba:2b593baa034c": {
@@ -1799,24 +1763,6 @@
     "closed_at": null,
     "active": true
   },
-  "lba:4eb2067b57cf": {
-    "id": "lba:4eb2067b57cf",
-    "source": "lba",
-    "entreprise": "GROUPEMENT D EMPLOYEURS COMPETENCES 43",
-    "intitule": "Apprenti(e) serveur/serveuse (H/F)",
-    "ville": "43190 Tence",
-    "contrat": "apprentissage",
-    "niveau": "",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216JGGD",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-11-12",
-    "date_debut": null,
-    "first_seen": "2026-11-14T11:59:19Z",
-    "closed_at": "2026-11-17T14:12:49Z",
-    "active": false
-  },
   "lba:502a055df5a2": {
     "id": "lba:502a055df5a2",
     "source": "lba",
@@ -2231,24 +2177,6 @@
     "closed_at": "2026-12-08T16:25:58Z",
     "active": false
   },
-  "lba:5e81c6ce4de9": {
-    "id": "lba:5e81c6ce4de9",
-    "source": "lba",
-    "entreprise": "BOW MEDICAL",
-    "intitule": "Chef de projet fonctionnel F/H en contrat d’alternance",
-    "ville": "43 AVENUE D'ITALIE 80090 AMIENS",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 12,
-    "teletravail": "",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6abcd946c5256f3f6f916891/chef-de-projet-fonctionnel-f-h-en-contrat-d-alternance",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-09-30",
-    "date_debut": "2026-09-30",
-    "first_seen": "2026-09-30T11:01:02Z",
-    "closed_at": "2026-11-17T14:12:49Z",
-    "active": false
-  },
   "lba:60277294ccb9": {
     "id": "lba:60277294ccb9",
     "source": "lba",
@@ -2643,24 +2571,6 @@
     "date_debut": null,
     "first_seen": "2026-11-06T12:47:28Z",
     "closed_at": "2026-12-05T14:06:25Z",
-    "active": false
-  },
-  "lba:6f79d06fb776": {
-    "id": "lba:6f79d06fb776",
-    "source": "lba",
-    "entreprise": "Ministère de l'Intérieur",
-    "intitule": "Apprenti.e développeur.se au centre de cyberdéfense du ministère de l'intérieur",
-    "ville": "31000 Toulouse",
-    "contrat": "apprentissage",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": 24,
-    "teletravail": "",
-    "url": "https://www.pass.fonction-publique.gouv.fr/offre/apprentie-developpeurse-au-centre-de-cyberdefense-du-ministere-de-linterieur",
-    "categorie": "Cybersécurité",
-    "date_publication": "2026-11-05",
-    "date_debut": "2027-01-14",
-    "first_seen": "2026-11-13T12:55:51Z",
-    "closed_at": "2026-11-17T14:12:49Z",
     "active": false
   },
   "lba:70b832475bc5": {
@@ -3111,24 +3021,6 @@
     "date_debut": null,
     "first_seen": "2026-12-19T10:32:29Z",
     "closed_at": "2026-12-26T11:31:09Z",
-    "active": false
-  },
-  "lba:87cd7492b46d": {
-    "id": "lba:87cd7492b46d",
-    "source": "lba",
-    "entreprise": "Auchan Retail France",
-    "intitule": "Chef de projets Outils &amp; Méthodes en alternance F/H",
-    "ville": "59491 Villeneuve-d'Ascq",
-    "contrat": "indifferent",
-    "niveau": "Master, titre ingénieur, grande école (Bac+5)",
-    "duree_mois": null,
-    "teletravail": "",
-    "url": "https://www.meteojob.com/jobs/55891961?utm_source=labonnealternance&utm_medium=aggregator-free&utm_campaign=alternance",
-    "categorie": "Produit, Support & Gestion de projet",
-    "date_publication": "2026-10-28",
-    "date_debut": null,
-    "first_seen": "2026-10-29T02:41:04Z",
-    "closed_at": "2026-11-17T14:12:49Z",
     "active": false
   },
   "lba:88cdfbf16b69": {
